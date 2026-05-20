@@ -1,0 +1,672 @@
+﻿,task_id,category,prompt,reference_answer,model_response,score
+0,221.0,text_generation,Write a horror story opening sentence.,The basement door creaked open even though I lived alone.,"Here's a plan to generate several options, catering to different subgenres of horror (psychological, visceral/body horror, cosmic/supernatural, gothic/atmospheric). This gives the user variety based on what kind of ""feel"" they are looking for.
+
+1.  **Psychological:** Focus on doubt, perception, or internal dread.
+2.  **Visceral/Body Horror:** Focus on physical discomfort, injury, or unnatural biology.
+3.  **Cosmic/Supernatural:** Focus on the unknown, vastness, or things that shouldn't exist.
+4.  **Gothic/Atmospheric:** Focus on setting, decay, and oppressive mood.
+
+I will select one strong option for each category to provide a diverse set of choices.",keywords: 0.1
+1,222.0,text_generation,Draft a LinkedIn post about learning a new skill.,I am excited to share that I have finally mastered Python!,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The goal is to draft a LinkedIn post about ""learning a new skill.""
+2.  **Determine the Goal/Tone of a LinkedIn Post:** LinkedIn posts should be professional, engaging, insightful, and often encourage discussion (comments). They shouldn't just state facts; they need a narrative arc or a takeaway lesson.
+3.  **Identify Key Angles/Tones (The ""Why""):** A post about learning can take several tones:
+    *   *Inspirational/Vulnerable:* Focuses on the struggle, the effort, and the growth mindset. (High engagement potential).
+    *   *Practical/Technical:* Focuses on the specific skill learned and its immediate business application. (Good for industry experts).
+    *   *Reflective/Philosophical:* Focuses on *how* to learn, not just *what* was learned. (Broad appeal, thought leadership).
+4.  **Structure a High-Performing LinkedIn Post:** A good structure usually includes:
+    *   **The Hook (Crucial):** The first 1-2 lines must grab attention (a question, a bold statement, or an immediate realization).
+    *   **The Body/Story:** The narrative (what I learned, why it was hard, what the process was). Use short paragraphs and bullet points for readability.
+    *   **The Takeaway/Lesson:** What did this mean for my career/life? This is the ""value"" the reader gets.
+    *   **Call to Action (CTA):** A question to prompt comments (""What are you learning right now?"" or ""Any tips for a beginner?"").
+    *   **Hashtags:** Relevant and specific (#Learning #SkillDevelopment #CareerGrowth).
+
+5.  **Develop Options based on Tone (Drafting the Content):**
+
+    *   *(Self-Correction/Refinement during drafting: Avoid sounding boastful. Focus on the *process*, not just the achievement.)*
+
+    *   **Option 1 (The Vulnerable/Relatable Approach):** Best for general audience, high engagement. Focuses on the struggle and consistency.
+    *   **Option 2 (The Professional/Technical Approach):** Best if the skill is directly related to one's industry (e.",keywords: 0.4667
+2,223.0,text_generation,Write a haiku about autumn.,Yellow leaves fall down / Crisp air chills the morning sun / Winter is coming.,"Red leaves drift and fall,
+Crisp air whispers through the trees,
+Winter slumber nears.",keywords: 0.5
+3,224.0,text_generation,Generate a name for a futuristic neon-lit city.,Neo-Veridia,"Here's a plan to generate diverse and evocative names:
+1.  **Analyze the core elements:** ""Futuristic,"" ""Neon-lit,"" ""City."" These suggest high technology, vibrant artificial light, verticality, and often a blend of decay/glamour (cyberpunk aesthetic).
+2.  **Determine naming styles:** I should offer options that fit different tones (e.g., sleek/minimalist, cyberpunk/gritty, evocative/mythic, purely technological).
+3.  **Generate categories:** This makes the list useful for the user regardless of their specific vision.
+
+*(Self-Correction during generation: Avoid generic sci-fi tropes like ""Neo-"" unless it's part of a stronger compound word.)*",
+4,225.0,text_generation,Write a short product review for a waterproof watch.,This watch survived a 10m dive and still looks brand new!,"Here's a thinking process that leads to the suggested reviews:
+
+1.  **Analyze the Request:** The user wants a ""short product review"" for a ""waterproof watch.""
+2.  **Determine Key Selling Points/Review Focus:** What do people care about when buying a waterproof watch?
+    *   Water resistance (the main feature).
+    *   Durability/Reliability.
+    *   Appearance/Style (does it look good?).
+    *   Comfort/Wearability.
+3.  **Identify Target Tones/Scenarios:** A single review might not fit all needs. I should offer a few options:
+    *   *Option 1:* Enthusiastic/Casual (for social media or friends).
+    *   *Option 2:* Detailed/Technical (for Amazon or a dedicated product site).
+    *   *Option 3:* Short and Punchy (quick recommendation).
+
+4.  **Drafting - Option 1 (Enthusiastic/Lifestyle):** Focus on the *experience*. Mention swimming, rain, etc.
+    * *(Self-Correction: Make sure to emphasize that it actually worked in water.)*
+5.  **Drafting - Option 2 (Detailed/Technical):** Use specific language (e.g., ""dive,"" ""battery life,"" ""seals""). This builds trust.
+6.  **Drafting - Option 3 (Short & Punchy):** Get straight to the point. Perfect for a quick rating or headline.
+
+7.  **Final Review and Polish:** Present the options clearly so the user can choose the tone that best suits their needs. (This results in the final structured answer.)",keywords: 1.0
+5,226.0,text_generation,Draft a text message inviting a friend for coffee.,Hey! Are you free for a coffee at 5 PM today?,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The goal is to draft a text message invitation to a friend for coffee.
+2.  **Determine the Tone/Style:** Since it's a text to a *friend*, the tone should be casual, friendly, and low-pressure. (Avoid overly formal language.)
+3.  **Identify Necessary Components:** A good invitation needs:
+    *   A greeting (Hey, Hi).
+    *   The purpose (Coffee/Catch up).
+    *   A suggestion of timing/availability (When are you free?).
+    *   A call to action (Let me know!).
+4.  **Develop Options based on different scenarios:** People have different relationships with friends and different levels of urgency/formality, even in texts.
+
+    *   *Option 1: Casual & Quick (The default choice).* This is for a friend you talk to often but haven't seen recently. Keep it short.
+    *   *Option 2: Specific & Planning Ahead.* Use this when you know you want to meet, but need them to check their schedule.
+    *   *Option 3: Low-Key/Spontaneous (The ""I'm free now"" vibe).* Good for a friend you might see unexpectedly or who is busy.
+    *   *Option 4: The Detailed/Enthusiastic.* Use this if you haven't seen them in ages and want to emphasize the catch-up aspect.
+
+5.  **Drafting and Refining (Self-Correction during drafting):**
+    *   *(Initial thought for Option 1: ""Want coffee sometime?"")* -> Too vague. Needs a little more energy. *Revision:* Add an emoji and suggest a timeframe.
+    *   *(Checking the tone for all options):* Are they all friendly? Yes. Are they clear? Yes, they state the activity (coffee) and the goal (catching up).
+
+6.  **Final Presentation:** Organize the options clearly so the user can pick the one that best suits their relationship with the friend. (This leads to the structured response provided.)",keywords: 0.9
+6,227.0,text_generation,Write a pirate-themed greeting.,Ahoy there matey! Ready to set sail for gold?,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""pirate-themed greeting."" This means it needs to sound authentic, fun, and incorporate common pirate tropes (swashbuckling language, nautical terms, aggressive/boisterous tone).
+
+2.  **Determine Tone/Style Options:** A single greeting might not fit all contexts. I should offer variety:
+    *   *Option 1:* Classic/Boastful (The traditional ""Arrr!"").
+    *   *Option 2:* Friendly/Welcoming (For a casual meeting).
+    *   *Option 3:* Dramatic/Intimidating (If the greeting needs impact).
+    *   *Option 4:* Short and Sweet (Quick, punchy, easy to use).
+
+3.  **Drafting - Incorporating Pirate Vocabulary:**
+    *   *Key words:* Arrr, matey, landlubber, scallywag, booty, kraken, doubloons, ahoy, savvy, walk the plank.
+    *   *Grammar/Syntax:* Exaggeration, archaic phrasing (""Hark!"", ""By the beard of..."").
+
+4.  **Developing Specific Greetings (Self-Correction/Refinement):**
+
+    *   *(Initial thought for a greeting):* Hello there! -> *Revision:* Needs more flair. ""Ahoy, matey!""
+    *   *(Focusing on welcome):* Make it sound like they've arrived at a port. Use nautical imagery.
+    *   *(Focusing on energy/boast):* Start with an exclamation and end with a challenge or promise of fun.
+
+5.  **Final Selection and Formatting:** Present the options clearly so the user can choose the tone that best suits their needs. (This leads to the structured response provided below.)",keywords: 0.9
+7,228.0,text_generation,Generate a title for a cookbook about spicy food.,Feel the Heat: 101 Spicy Recipes.,"Here's a thinking process that leads to the suggested titles:
+
+1.  **Analyze the Request:** The goal is to generate a title for a cookbook specifically about ""spicy food.""
+
+2.  **Determine Target Audiences/Tones (Categorization Strategy):** A single title won't work for everyone. I need to offer options based on different vibes:
+    *   *Fun/Playful:* For casual readers, emphasizing the excitement.
+    *   *Serious/Gourmet:* For experienced cooks, focusing on technique and depth.
+    *   *Intense/Warning:* For extreme spice lovers (the ""heat"" factor).
+    *   *Simple/Direct:* Clear, SEO-friendly titles.
+
+3.  **Brainstorm Keywords & Concepts:**
+    *   Spice, Heat, Chili, Pepper, Fire, Inferno, Kick, Zing, Burn, Flavor, Spice Rack, Global, Culinary, Recipe, Delicious.
+
+4.  **Develop Titles within Categories (Drafting):**
+
+    *   **🔥 Intense/Warning (Focus on the burn):**
+        *   The Scoville Scale Cookbook. (Too technical?)
+        *   Burn Baby Burn. (A bit cheesy.)
+        *   Dangerously Delicious. (Better.)
+        *   Heat Wave Recipes. (Good, evocative.)
+
+    *   **🌶️ Fun/Playful (Focus on the experience):**
+        *   Spice Rack Shenanigans. (Too silly?)
+        *   Kiss the Heat. (Classic phrase.)
+        *   The Chili Kick Cookbook. (Simple and fun.)
+        *   Sweat & Spice. (Evocative.)
+
+    *   **🌍 Global/Gourmet (Focus on origin and depth):**
+        *   A World of Chilies. (Accurate, but bland.)
+        *   Global Heat: Recipes from Every Corner. (Stronger.)
+        *   The Art of Spice: From Sichuan to Sumatra. (Very gourmet.)
+
+    *   **🔪 Simple/Direct (Focus on clarity and searchability):**
+        *   Spicy Food Cookbook. (Too basic.)
+        *   Ultimate Guide to Spicy Recipes. (Better.)
+        *   Recipes for the Heat Seeker. (Good niche appeal.)
+
+5.  **Refine and Polish (Selecting the Best Options",keywords: 1.0
+8,229.0,text_generation,Write a formal apology for missing a deadline.,Please accept my sincere apologies for the delay in submitting the report.,"Here's a thinking process that leads to the suggested apologies:
+
+1.  **Analyze the Request:** The user needs a ""formal apology for missing a deadline."" This means the tone must be professional, respectful, accountable, and proactive (offering solutions).
+
+2.  **Determine Necessary Components of a Good Apology (The Structure):**
+    *   **Acknowledgement/Apology:** State clearly what went wrong and apologize immediately. (Don't bury the lead.)
+    *   **Acceptance of Responsibility:** Do not make excuses; take ownership of the failure. (Crucial for professionalism.)
+    *   **Explanation (Briefly):** Provide a concise, professional reason *without* sounding defensive or blaming others. (Keep this short.)
+    *   **Mitigation/Solution:** State what you are doing *now* to fix it and when the new deliverable will arrive. (This is the most important part for the recipient.)
+    *   **Reassurance/Commitment:** Promise that this won't happen again and thank them for their patience.
+
+3.  **Identify Different Scenarios/Audiences (To provide options):** A single template isn't enough. The tone changes depending on who is receiving it:
+    *   *Scenario 1:* Internal (Colleague/Manager) - Needs to be collaborative but accountable.
+    *   *Scenario 2:* External (Client/Executive) - Needs to be highly polished, reassuring, and focused on maintaining trust.
+    *   *Scenario 3:* General/Formal (When the delay is significant) - Requires maximum formality and detailed planning.
+
+4.  **Drafting the Templates (Applying the Structure):**
+
+    *   *(Self-Correction during drafting: Avoid weak language like ""I'm sorry if..."" Use strong, direct apologies like ""Please accept my sincere apologies."")*
+
+    *   **Template 1 (Client/Executive - Highest Formality):** Focus on impact and trust. Needs formal salutations and closings.
+    *   **Template 2 (Manager/Internal - Professional but Direct):** Focus on the plan and minimizing disruption to the team.
+    *   **Template 3 (Short & Urgent - Quick Fix):** For when you need to apologize immediately via email, but don't have time for a long explanation.
+
+5.  **Review",keywords: 0.9
+9,230.0,text_generation,Write a 1-sentence sales pitch for an umbrella.,Never get wet again with our wind-resistant canopy.,"Here's a thinking process that leads to the suggested pitches:
+
+1.  **Analyze the Request:** The goal is a *one-sentence* sales pitch for an *umbrella*.
+2.  **Identify the Product's Core Function/Problem Solved:** An umbrella keeps you dry from rain (and sometimes sun). It provides protection, comfort, and reliability.
+3.  **Determine Target Angles (The ""Hook""):** A good sales pitch doesn't just describe; it evokes a feeling or solves a pain point.
+    *   *Angle 1: Practicality/Necessity (Focus on rain).*
+    *   *Angle 2: Style/Image (Focus on looking good while protected).*
+    *   *Angle 3: Emotional Relief (Focus on the misery of getting wet).*
+    *   *Angle 4: Urgency/Simplicity (The quick, punchy pitch).*
+
+4.  **Drafting Pitches (Self-Correction/Refinement):**
+
+    *   *(Attempt 1 - Too boring):* Buy this umbrella to keep you dry when it rains. (Weak.)
+    *   *(Attempt 2 - Focus on pain point):* Don't let the rain ruin your day; grab an umbrella and stay perfectly dry. (Getting closer, but a little long.)
+    *   *(Attempt 3 - Punchy/Confident):* Your perfect shield against unpredictable weather is here. (Good, slightly dramatic.)
+    *   *(Attempt 4 - Focus on freedom/experience):* Keep your plans intact—just pop open this umbrella and walk through the storm worry-free. (A bit long for a single sentence pitch.)
+
+5.  **Selecting the Best Options (Offering Variety):** Since ""best"" depends on the brand's tone, I should provide options: one witty, one practical, and one dramatic/powerful.
+
+6.  **Final Selection (The Output):** (This leads to the structured answer provided below.)",keywords: 1.0
+10,231.0,text_generation,Describe a sunset on Mars in one sentence.,The blue sun dipped below the dusty red horizon.,"Here's a thinking process that leads to the suggested descriptions:
+
+1.  **Analyze the Request:** The goal is to describe a ""sunset on Mars"" in *one sentence*.
+2.  **Identify Key Elements of a Martian Sunset (The Science/Atmosphere):**
+    *   Mars has an atmosphere, but it's very thin (mostly CO2).
+    *   Dust is common (red/ochre color).
+    *   The sky often appears pinkish or salmon-colored.
+    *   Crucially, due to the scattering properties of the fine dust and the atmospheric composition, sunsets on Mars are famously *blue* or *deep blue/purple*, not red like Earth's. (This is the most important detail to include for accuracy.)
+    *   The overall feeling is alien, desolate, and vast.
+3.  **Determine the Tone/Focus:** A single sentence needs a strong visual hook. I can focus on:
+    *   A) The color contrast (blue vs. red planet).
+    *   B) The atmosphere/dust quality.
+    *   C) The feeling of isolation/scale.
+4.  **Drafting Options (Self-Correction/Refinement):**
+
+    *   *(Attempt 1 - Focus on Red)*: The sun dips below the dusty horizon, painting the red landscape with orange light. (Too generic; misses the blue aspect.)
+    *   *(Attempt 2 - Focus on Blue)*: A deep sapphire glow washes over the ochre plains as the Martian sun sinks into a brilliant blue haze. (Stronger, includes color and location.)
+    *   *(Attempt 3 - Poetic/Atmospheric)*: The thin atmosphere catches the light, casting an ethereal, cobalt curtain across the rust-colored wastes. (More evocative.)
+
+5.  **Selecting the Best Options:** Provide a few choices based on different tones (Scientific, Poetic, Simple).
+
+    *   *(Final Selection - Choosing the most accurate and impactful one first)*: The blue glow is the defining feature.
+6.  **Final Polish:** (This leads to the structured answer provided below.)",
+11,232.0,text_generation,Write a funny pun about bread.,I am bready for a great day!,"Here's a thinking process that leads to the suggested puns:
+
+1.  **Analyze the Request:** The goal is to write a *funny pun* specifically about *bread*.
+2.  **Identify Key Concepts/Words related to Bread:**
+    *   Loaf, crust, crumb, dough, yeast, bake, oven, slice, baguette, rye, sourdough.
+3.  **Brainstorm Pun Opportunities (Homophones/Double Meanings):**
+    *   *Dough:* Sounds like ""do."" (e.g., ""I don't know what to do..."")
+    *   *Crust:* Could relate to being tough or outer layer.
+    *   *Loaf:* Can mean a prison term (a ""loaf"" of time).
+    *   *Knead:* Sounds like ""need."" (This is the most obvious and strongest pun.)
+    *   *Rise:* Relates to rising dough, but also general upward movement.
+4.  **Develop Puns using the Strongest Opportunities:**
+
+    *   **Focus on ""Need"" / ""Knead"":** This is gold.
+        *   *Draft 1:* I knead a snack. (A bit weak.)
+        *   *Draft 2 (Better):* When I'm hungry, I really *knead* some bread. (More context.)
+    *   **Focus on ""Loaf"" / Prison:**
+        *   *Draft 3:* Don't worry, I won't keep you in a *loaf* of time. (A bit clunky.)
+    *   **Focus on General Bread/Baking:**
+        *   *Draft 4 (Self-referential):* Let's get this bread! (Popular phrase, good for a quick joke.)
+
+5.  **Select and Refine the Best Options (Offering variety):**
+
+    *   The ""Knead"" pun is classic and reliable.
+    *   The ""Loaf/Bread"" slang option is modern and punchy.
+    *   A simple, observational one (like a joke setup).
+
+6.  **Final Selection (Choosing the most universally funny and pun-heavy option):** The ""Knead"" pun is usually the winner. I'll also include the popular ""Let's get this",keywords: 0.9
+12,233.0,text_generation,Draft a short bio for a travel blogger.,Exploring the hidden corners of the world one city at a time.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""short bio"" for a ""travel blogger."" This means the tone should be engaging, adventurous, and informative (but brief).
+
+2.  **Determine Target Audiences/Styles:** A single bio won't fit all bloggers. I need to offer options based on different *vibes* or niches:
+    *   *The Adventurer:* Focuses on action, grit, and exploration. (High energy)
+    *   *The Luxury/Relaxation Expert:* Focuses on comfort, aesthetics, and curated experiences. (Polished, aspirational)
+    *   *The Budget/Culture Seeker:* Focuses on authenticity, local life, and smart travel. (Relatable, practical)
+    *   *The Short & Punchy:* For platforms like Instagram or Twitter where space is minimal. (Direct, witty)
+
+3.  **Drafting - Core Components of a Good Bio:**
+    *   Hook/Identity Statement (Who are you?)
+    *   Niche/Focus (What do you write about?)
+    *   Call to Action/Value Proposition (Why should they follow?)
+
+4.  **Developing the Options (Self-Correction/Refinement):**
+
+    *   *(Drafting The Adventurer):* Needs strong verbs and exotic locations. *Initial thought: I go everywhere.* -> *Better: Focus on the feeling of getting lost and finding yourself.*
+    *   *(Drafting The Luxury Blogger):* Must use evocative, sophisticated language (e.g., ""curated,"" ""opulence,"" ""escape""). Avoid sounding too stuffy; keep it aspirational but achievable.
+    *   *(Drafting The Budget/Culture Seeker):* Needs to sound knowledgeable and helpful. Use phrases like ""local secrets"" or ""travel hacks.""
+    *   *(Drafting Short & Punchy):* Keep it under 2-3 lines. Use emojis for visual appeal (standard practice in social media bios).
+
+5.  **Final Review:** Organize the options clearly, giving the user context on *when* to use each one. (This adds value and makes the response more useful.) (The resulting structure is what was presented in the final answer.)",keywords: 0.9
+13,234.0,text_generation,Write a riddle about a shadow.,I follow you all day but disappear at night. What am I?,"Here's a thinking process that leads to the suggested riddles:
+
+1.  **Analyze the Subject:** The subject is a ""shadow."" What are its key characteristics?
+    *   It has no substance (it's an absence of light).
+    *   It follows you (it mimics your movements).
+    *   It changes size and shape (depending on the light source/angle).
+    *   It only exists when there is light.
+    *   It cannot be touched or held.
+
+2.  **Determine the Tone/Style:** Riddles can be mysterious, playful, philosophical, or straightforwardly descriptive. I should offer a few options to suit different tastes.
+
+3.  **Drafting - Option 1: The Classic/Mysterious Approach (Focus on existence and following):**
+    *   *Idea:* I follow you but have no legs. I disappear when the light is gone.
+    *   *Refinement:* Needs more poetic language. Start with a question or a paradoxical statement.
+
+4.  **Drafting - Option 2: The Descriptive/Physical Approach (Focus on size and dependence):**
+    *   *Idea:* My shape changes, but I am always attached to you. I get bigger at sunrise/sunset.
+    *   *Refinement:* Use strong verbs related to light and darkness.
+
+5.  **Drafting - Option 3: The Short/Punchy Approach (Focus on the paradox):**
+    *   *Idea:* What is real but not there?
+    *   *Refinement:* Keep it simple, focusing on the *lack* of being.
+
+6.  **Selecting and Formatting:** Present the options clearly, ensuring the answer is provided separately. (I will choose Option 1 as the primary riddle because it captures the essence best.)
+
+**(Self-Correction during drafting):** I must ensure the clues don't accidentally point to something else (like a reflection or smoke). The dependence on *light* and the *following* action are crucial differentiators.
+
+7.  **Final Polish:** (The resulting riddles below.)",keywords: 1.0
+14,235.0,text_generation,Generate a name for a new energy drink.,VoltRush,"Here's a thinking process that leads to the suggested names:
+
+1.  **Analyze the Request:** The user wants a name for a ""new energy drink."" This is highly open-ended, so I need to provide variety based on different marketing angles (energy/power, natural/clean, edgy/aggressive, flavor-focused).
+
+2.  **Determine Target Vibes/Categories:** A successful energy drink name usually falls into one of these buckets:
+    *   **The Extreme/Aggressive:** Promises maximum power, intensity, and focus. (Think Red Bull, Monster)
+    *   **The Clean/Natural:** Appeals to health-conscious consumers who want energy without the crash or artificial ingredients. (Think Celsius, Liquid IV)
+    *   **The Futuristic/Scientific:** Suggests advanced technology, cognitive enhancement, or a breakthrough formula. (Think names with ""Syn,"" ""Nova,"" ""Apex"")
+    *   **The Playful/Flavor-Focused:** Emphasizes taste and fun, making it less intimidating than pure ""power.""
+    *   **The Simple/Direct:** Easy to remember, punchy, and authoritative.
+
+3.  **Brainstorm Names within Categories (Drafting):**
+
+    *   *Aggressive:* Surge, Blast, Apex, Overdrive, Jolt, Nitro.
+    *   *Clean/Natural:* Zenith, Flow, Aura, Vitality, Source, Bloom.
+    *   *Futuristic/Scientific:* Synapse, Cortex, Nova, Quantum, Elevate.
+    *   *Playful/Flavor:* Zing, Pop!, BurstBerry, Electric Eel (too weird), FizzPop.
+    *   *Simple/Direct:* Boost, Kickstart, Prime, FocusFuel.
+
+4.  **Refine and Polish (Selecting the Best Options):** I need to present these options clearly so the user can pick a style that matches their brand identity. I will group them by the *feeling* they evoke.
+
+    *   *(Self-Correction during refinement: Don't just list names; explain *why* the name works for marketing.)*
+
+5.  **Final Output Generation:** (This leads to the structured response provided below, offering variety and context.)",
+15,236.0,text_generation,Write a congratulatory message for a promotion.,Congratulations on your well-deserved promotion!,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""congratulatory message for a promotion."" This is a very broad request, so the best approach is to provide *options* tailored to different relationships and tones (formal, casual, professional/colleague, close friend).
+
+2.  **Determine Key Variables & Tones:**
+    *   **Recipient:** Boss/Mentor (Formal/Respectful) vs. Colleague (Professional/Friendly) vs. Friend (Casual/Enthusiastic).
+    *   **Medium:** Email (More structured) vs. Text/Card (Shorter, punchier).
+    *   **Tone:** Formal (Corporate), Semi-Formal (Warm Professional), Casual (Fun/Personal).
+
+3.  **Draft Options based on Tone/Relationship:**
+
+    *   **Option 1: Formal (For a Boss or Senior Colleague):** Needs to be respectful, acknowledge the achievement professionally, and express confidence in their future success.
+        * *Keywords:* Well-deserved, leadership, congratulations, continued success.
+        * *(Drafting Check: Is it too effusive? No, it sounds professional.)*
+
+    *   **Option 2: Semi-Formal/Professional (For a Colleague or Team Member):** Needs to be warm but still workplace appropriate. Focus on teamwork and recognition.
+        * *Keywords:* Hard work, dedication, exciting news, congrats.
+        * *(Drafting Check: Is it generic? No, adding ""you earned this"" makes it personal.)*
+
+    *   **Option 3: Casual/Friendly (For a Close Colleague or Friend):** Needs enthusiasm, humor (optional), and genuine excitement. Keep it short for text/social media.
+        * *Keywords:* Amazing, crushing it, deserved, celebrate.
+        * *(Drafting Check: Is it appropriate? Yes, if the relationship allows for casual language.)*
+
+    *   **Option 4: Short & Sweet (For a quick message/text):** Needs maximum impact with minimum words.
+        * *Keywords:* Congrats, amazing, well done.
+
+4.  **Review and Refine (Adding Structure):** Organize the options clearly so the user can pick the best fit. Add tips on how to personalize them (e.g",keywords: 0.9
+16,237.0,text_generation,Describe a futuristic robot in one sentence.,A sleek chrome unit with glowing optic sensors and silent gears.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a description of a ""futuristic robot"" and it must be exactly ""one sentence.""
+2.  **Determine Key Elements of ""Futuristic Robot"":** To make it sound futuristic, I need elements like advanced materials, unusual functions, glowing parts, or highly sophisticated design.
+3.  **Identify Different Tones/Styles (to offer variety):** A single description can be clinical, poetic, menacing, or utilitarian.
+
+    *   *Option 1: Sleek/Elegant (Focus on appearance)* -> Needs smooth lines, advanced materials.
+    *   *Option 2: Powerful/Menacing (Focus on threat/power)* -> Needs sharp edges, glowing energy, combat readiness.
+    *   *Option 3: Utility/Sci-Fi Tech (Focus on function/purpose)* -> Needs complex systems, specific tasks (e.g., repair, data processing).
+    *   *Option 4: Poetic/Abstract (Focus on feeling/concept)* -> Less about mechanics, more about existence.
+
+4.  **Drafting and Refining (Self-Correction/Editing for Conciseness):**
+
+    *   *(Drafting Option 1 - Sleek):* It has chrome parts and moves smoothly. (Too simple.) *Refinement:* A humanoid construct of polished obsidian and glowing cerulean joints, moving with liquid grace. (Good, descriptive.)
+    *   *(Drafting Option 2 - Menacing):* It is big and scary and shoots lasers. (Too childish.) *Refinement:* Its chassis of blackened plasteel hums with contained plasma energy, ready to unleash devastating force upon any threat. (Stronger vocabulary.)
+    *   *(Drafting Option 3 - Utility/Sci-Fi Tech):* It fixes things using light beams and has many screens. (Weak.) *Refinement:* Equipped with multi-spectrum optical sensors and articulated manipulators, it can repair anything from a microchip to a skyscraper's structural integrity. (Focuses on capability.)
+
+5.  **Final Selection:** Presenting the options categorized by tone allows the user to pick the one that best suits their needs. (This is the final output structure.)",
+17,238.0,text_generation,Write a call to action for a charity donation.,Help us make a difference—donate today to save lives.,"Here's a thinking process that leads to the suggested CTAs:
+
+1.  **Analyze the Request:** The user wants a ""call to action"" (CTA) for a ""charity donation."" This is broad, so I need to provide options tailored to different tones and scenarios.
+
+2.  **Identify Key Components of a Strong CTA:** A good charity CTA must be:
+    *   **Urgent/Emotional:** It needs to evoke empathy or a sense of immediate necessity.
+    *   **Clear:** The donor must know *exactly* what to do (the mechanism).
+    *   **Impactful:** It must connect the donation amount/action to a tangible outcome.
+
+3.  **Determine Different Tonal Approaches (Scenarios):** A single CTA won't work for every charity. I need variety:
+    *   *Emotional/Heartfelt:* For causes involving suffering, children, or animals. (Focus on empathy).
+    *   *Urgent/Crisis-Driven:* For immediate needs (disaster relief, medical emergencies). (Focus on time sensitivity).
+    *   *Practical/Impact-Focused:* For measurable outcomes (education, clean water). (Focus on ROI/tangible change).
+    *   *Short & Punchy (Social Media):* Needs to be brief and highly shareable.
+
+4.  **Drafting the Options (Structuring the Output):** I will categorize the CTAs so the user can pick the one that best fits their specific campaign.
+
+    *   *(Self-Correction during drafting: Don't just give a button text; provide surrounding copy too, as context is crucial.)*
+
+5.  **Refining Specific Examples:**
+
+    *   *The Emotional:* Use words like ""hope,"" ""dignity,"" ""change lives."" (Example: Focus on the *person*, not just the problem).
+    *   *The Urgent:* Use phrases like ""right now,"" ""critical need,"" ""don't wait."" (Example: Time is running out).
+    *   *The Impact-Focused:* Quantify the donation. ($25 = X; $100 = Y). This makes the abstract concrete.
+    *   *The Short/Social Media:* Use emojis, strong verbs, and direct links.
+
+6.  **Adding Best Practices:** I must include a section of """,keywords: 0.4
+18,239.0,text_generation,Write a warning sign for a high-voltage area.,DANGER: High Voltage. Keep away at all times.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The goal is to write a ""warning sign"" for a ""high-voltage area."" This requires conveying extreme danger, urgency, and specific instructions (or warnings about the hazard).
+
+2.  **Determine Key Components of a Warning Sign:**
+    *   **Visual Impact:** Must be highly visible (color: yellow/orange background, black text, red accents).
+    *   **Immediate Danger Statement:** What is the threat? (High Voltage Electricity).
+    *   **Severity Level:** How dangerous is it? (Lethal, Electrocution Risk).
+    *   **Action/Warning:** What should people do? (Stay away, Do not touch).
+    *   **Legal/Technical Detail:** Specific voltage warning (e.g., ""Danger: 138 kV"").
+
+3.  **Develop Different Tones/Styles (Targeting different contexts):**
+    *   **Style 1: Standard Industrial/Official (Most common and safest bet).** Focuses on clear, authoritative language.
+    *   **Style 2: Urgent/Lethal Warning (For maximum impact).** Uses all caps, bold text, and emphasizes death risk.
+    *   **Style 3: Concise/Minimalist (For small signs or quick warnings).** Gets straight to the point.
+
+4.  **Drafting - Iteration & Refinement:**
+
+    *   *(Self-Correction during drafting):* Just saying ""Danger"" isn't enough. I must specify *why* it's dangerous (electricity, voltage) and what the consequence is (electrocution, death).
+
+5.  **Final Selection and Formatting (Presenting multiple options for the user):** (This leads to the structured output provided below.)
+    *   *Adding visual cues:* Using ALL CAPS and bold text simulates the look of a real sign.
+    *   *Providing variations:* Offering different levels of detail allows the user to choose based on where the sign will be placed (e.g., near a substation vs. an open trench).",keywords: 0.9
+19,240.0,text_generation,Draft a short wedding invitation.,We invite you to celebrate our love on our wedding day.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""short wedding invitation."" This is very broad, so I need to provide options based on different tones (formal, casual, modern) and levels of detail (minimalist vs. traditional).
+
+2.  **Determine Essential Components of *Any* Wedding Invitation:**
+    *   The Couple's Names (or who is hosting/inviting).
+    *   The Event (The wedding ceremony).
+    *   Date and Time.
+    *   Location (Venue name and city).
+    *   Reception Information (Optional, but usually included).
+    *   RSVP/Details (Usually on an enclosure card, but good to mention).
+
+3.  **Develop Tone Options (The ""Short"" Factor):**
+
+    *   **Option 1: Formal & Traditional:** Needs elevated language, proper structure, and respectful phrasing. (Good for a black-tie or religious ceremony.)
+    *   **Option 2: Casual & Modern:** Needs relaxed language, focus on the celebration, and brevity. (Good for backyard, destination, or laid-back parties.)
+    *   **Option 3: Minimalist/Simple:** Focuses only on the core facts—the absolute shortest version. (Good for digital invites or very modern aesthetics.)
+
+4.  **Drafting the Templates (Self-Correction/Refinement):**
+
+    *   *(Initial thought for Formal:* ""Mr. and Mrs. Smith request the honor..."") -> *Correction:* This is too restrictive if one parent isn't involved, so I should use a more inclusive phrasing like ""Together with their families...""
+    *   *(Initial thought for Casual:* ""Come party!"") -> *Correction:* Too informal. Needs to sound excited but still respectful. Use phrases like ""Join us"" or ""We can't wait.""
+    *   *(Structuring the Output:* I must make it easy for the user to copy and paste, using placeholders [Brackets] so they know exactly what information to replace.)
+
+5.  **Final Review:** The resulting options are distinct, usable, and fulfill the requirement of being ""short"" while still containing all necessary information. (This leads to the structured response provided below.)",keywords: 0.8
+20,241.0,text_generation,Write a catchy headline for a tech news article.,The Future is Here: AI Surpasses Human Speed.,"Here's a thinking process that leads to the suggested headlines:
+
+1.  **Analyze the Request:** The user wants a ""catchy headline"" for a ""tech news article."" This is very broad, so I need to provide variety based on different *tones* and *angles* (excitement, fear/warning, deep dive, simplicity).
+
+2.  **Determine Categories of Tech News:** What kind of tech articles exist?
+    *   AI/ML breakthroughs (The future)
+    *   Gadgets/Consumer Electronics (The hype cycle)
+    *   Big Corporate Changes (Apple, Google, etc.) (The drama)
+    *   Cybersecurity/Privacy (The warning)
+    *   Space/Quantum Computing (The revolutionary)
+
+3.  **Identify ""Catchy"" Elements:** What makes a headline catchy?
+    *   **Intrigue/Mystery:** Using question marks or vague, powerful statements.
+    *   **Hyperbole/Exaggeration:** Making it sound bigger than life (""Game Changer,"" ""Revolution"").
+    *   **Urgency:** Using words like ""Now,"" ""Warning,"" ""Must-Know.""
+    *   **Brevity:** Short, punchy, and easy to read on a phone screen.
+    *   **Emotional Hook:** Fear (privacy), Awe (AI), Greed (investment).
+
+4.  **Draft Headlines by Tone/Focus (Self-Correction/Refinement):**
+
+    *   *(Initial thought for AI: ""New AI model is good."")* -> *Too boring.*
+    *   *(Revision for AI - Focus on impact:* How does it change life?)* -> **""The AI That Just Changed Everything.""** (Good, but needs more punch.)
+    *   *(Focusing on the 'Wow' factor/Hype):* Needs a dramatic verb. ""Unleashed,"" ""Cracks,"" ""Shatters.""
+
+5.  **Structure the Output:** To be most helpful, I shouldn't just give one headline. I need to categorize them so the user can pick the right tone for their specific article.
+
+    *   *Category 1: The Hype/Excitement (For breakthroughs).*
+    *   *Category 2: The Warning/Fear (For security or ethical issues).*
+    *   *Category 3:",keywords: 1.0
+21,242.0,text_generation,Write a short script line for a superhero.,I don't need a cape to save this city.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""short script line for a superhero."" This is very open-ended, so I need to provide variety based on different *types* of superheroes or tones (serious, witty, dramatic).
+
+2.  **Determine Categories/Tones (To offer choice):**
+    *   **The Serious/Dramatic Hero:** Needs gravitas, commitment, and a sense of duty. (Focus: Stakes, inevitability.)
+    *   **The Witty/Snarky Hero:** Needs quick dialogue, confidence, and disdain for the villain/situation. (Focus: Humor, verbal jab.)
+    *   **The Mysterious/Introspective Hero:** Needs vague pronouncements, focus on self or fate. (Focus: Philosophy, enigma.)
+    *   **The Action-Oriented Hero:** Needs a direct command or declaration of power. (Focus: Immediate threat, capability.)
+
+3.  **Drafting Lines (Self-Correction/Refinement):**
+
+    *   *(Attempt 1 - Serious)*: ""You can't win."" (Too generic.) -> *Revision:* Make it about the consequence. ""This ends here."" or ""The city needs more than your chaos.""
+    *   *(Attempt 2 - Witty)*: ""Are you done?"" (Weak.) -> *Revision:* Target the villain's appearance/plan. ""Did you really think that worked?"" or ""I've seen better villains in a bad comic book.""
+    *   *(Attempt 3 - Mysterious)*: Needs to sound profound but simple. Focus on time, fate, or truth. ""The truth always finds its way out.""
+    *   *(Attempt 4 - Action/Power)*: Needs impact. A declaration of force. ""Time to clean up the mess.""
+
+4.  **Selecting and Formatting the Best Options:** (Presenting them clearly so the user can pick the tone they like.) I will provide a few options under descriptive headings. (This is the final output structure.)",keywords: 0.5
+22,243.0,text_generation,Generate a motto for a school.,Learning today for a better tomorrow.,"Here's a thinking process that leads to the suggested mottos:
+
+1.  **Analyze the Request:** The user wants a ""motto for a school."" This is very broad, so the best approach is to provide *categories* of mottos rather than just one generic answer. A good motto reflects the school's values, mission, or desired student outcome.
+
+2.  **Determine Key Themes/Values (What do schools usually want to convey?):**
+    *   Excellence/Achievement (Academic rigor)
+    *   Growth/Potential (Personal development)
+    *   Community/Support (Belonging, kindness)
+    *   Knowledge/Learning (The act of education itself)
+    *   Future/Action (Preparing for the world)
+
+3.  **Develop Mottos for Each Theme (Drafting & Refining):**
+
+    *   **Theme 1: Academic Excellence / Ambition (Formal, traditional)**
+        *   *Goal:* Sound smart, rigorous, and high-achieving.
+        *   *Keywords:* Knowledge, pursuit, excellence, truth.
+        *   *Examples:* ""Striving for knowledge."" -> *Refinement:* ""Pursuing knowledge, achieving greatness."" / ""Excellence in all we do.""
+
+    *   **Theme 2: Growth / Potential (Inspirational, modern)**
+        *   *Goal:* Focus on the journey and self-discovery.
+        *   *Keywords:* Grow, potential, discover, become.
+        *   *Examples:* ""Grow every day."" -> *Refinement:* ""Cultivating minds, shaping futures."" / ""Where curiosity takes flight.""
+
+    *   **Theme 3: Community / Character (Warm, supportive)**
+        *   *Goal:* Emphasize kindness, teamwork, and belonging.
+        *   *Keywords:* Together, community, heart, spirit.
+        *   *Examples:* ""Learn together."" -> *Refinement:* ""Learning with heart, growing with grace."" / ""A community of learners.""
+
+    *   **Theme 4: Action / Future Focus (Empowering, practical)**
+        *   *Goal:* Prepare students for the real world.
+        *   *Keywords:* Impact, action, lead, change.
+        *   *Examples:* ""Go out and do good."" -> *Refinement",keywords: 0.9
+23,244.0,text_generation,Write a professional out-of-office message for a holiday.,I am away for the holidays and will return on January 5th.,"Here's a thinking process that leads to the suggested options:
+
+1.  **Analyze the Request:** The user wants a ""professional out-of-office message"" specifically for a ""holiday."" This means the tone must be polite, professional, and informative, while clearly stating the absence period.
+
+2.  **Determine Necessary Components (The Structure):** A good OOO message needs four parts:
+    *   Greeting/Acknowledgement (Thank you for your email).
+    *   Absence Notification (When I am out and why).
+    *   Availability/Action Plan (When I will return, and who to contact in the interim).
+    *   Closing (Professional sign-off).
+
+3.  **Identify Target Audiences/Scenarios (To provide options):** A single template isn't enough. The tone needs to match the company culture or the urgency of the situation.
+    *   *Scenario 1:* Standard, formal corporate setting (The safest bet).
+    *   *Scenario 2:* Casual but professional (Good for smaller teams/creative industries).
+    *   *Scenario 3:* Urgent/Critical business needs (When immediate action is required from someone else).
+
+4.  **Drafting the Options (Refining the Tone):**
+
+    *   **Option 1: Formal & Standard (The Gold Standard):** Focus on clarity, dates, and a clear alternative contact. *Self-Correction:* Make sure to specify that emails will *not* be monitored.
+    *   **Option 2: Casual & Friendly (For internal/less formal clients):** Keep it warm but still professional. Use slightly softer language (""I'll be back,"" instead of ""My office is closed"").
+    *   **Option 3: Urgent/Critical Business (The Delegation Message):** This needs to be highly actionable. It must provide specific names and roles for different types of inquiries (e.g., Sales vs. Support).
+
+5.  **Adding Best Practices/Tips:** The user needs more than just text. They need advice on *how* to use the message (e.g., setting dates, checking internal contacts). This adds value and makes the response comprehensive.
+
+6.  **Final Review:** Check against the original request: Is it professional? Yes. Is it for a holiday? Yes (the language reflects that). Is it easy",keywords: 0.5
+24,245.0,text_generation,Write a short description of a rainy day.,The sound of raindrops on the tin roof was steady and soothing.,"Here's a plan to generate the description:
+1.  **Determine the tone:** Should it be cozy, melancholic, refreshing, or neutral? (I will aim for a balance—atmospheric and sensory.)
+2.  **Identify key elements:** Sound (pattering), sight (grayness, wetness), smell (petrichor).
+3.  **Structure the description:** Start with the overall atmosphere, move to specific sensations, and end with a feeling or image.
+
+*(Self-Correction during drafting: Avoid overly cliché phrases like ""dreary gray day"" and focus on active verbs and sensory details.)*",
+25,246.0,text_generation,Generate a recipe name for a chocolate cake.,Decadent Triple Chocolate Lava Cake.,"Here's a thinking process that leads to the suggested list:
+
+1.  **Analyze the Request:** The user wants a ""recipe name"" for a ""chocolate cake."" This is open-ended, so I need to provide variety based on different *styles* of names (elegant, dramatic, simple, descriptive).
+
+2.  **Determine Categories/Moods:** To give the best options, I should categorize them:
+    *   *Elegant/Fancy:* For a high-end bakery feel. (Focus on French, luxurious words.)
+    *   *Dramatic/Intense:* For rich, deep flavors. (Focus on descriptors like ""Midnight,"" ""Velvet."")
+    *   *Simple/Classic:* Easy to remember and descriptive. (Good for home baking.)
+    *   *Playful/Whimsical:* Fun names that evoke joy. (Good for parties or casual recipes.)
+    *   *Specific Flavor Focus:* If the cake has a unique element (e.g., espresso, raspberry).
+
+3.  **Brainstorm Names within Categories:**
+
+    *   *(Elegant):* Parisian, Decadence, Truffle, Ganache. -> *The Midnight Ganache Cake*, *Velvet Chocolate Dream*.
+    *   *(Dramatic/Intense):* Deep, Dark, Abyss, Noir. -> *Black Forest Whisper*, *Obsidian Chocolate Layer Cake*.
+    *   *(Simple/Classic):* Rich, Moist, Perfect. -> *Ultimate Chocolate Fudge Cake*, *Perfectly Moist Cocoa Cake*.
+    *   *(Playful/Whimsical):* Magic, Secret, Joy. -> *Chocolate Cloud Delight*, *Cocoa Kiss Cake*.
+    *   *(Specific Flavor Focus):* Espresso, Raspberry, Chili. -> *Espresso Mocha Dream*, *Raspberry Swirl Chocolate Cake*.
+
+4.  **Select and Refine the Best Options (Structuring the Output):** Grouping them makes the list more useful to the user. I will present a variety so they can choose based on their cake's actual flavor profile or desired tone. (Self-Correction: Don't just give one name; give many options.)
+
+5.  **Final Polish:** Organize the names into clear sections for maximum impact. (This leads directly to the final generated response.)",keywords: 0.9
+26,247.0,text_generation,Write a tweet about a new space discovery.,Astronomers just found a new Earth-like planet in the Goldilocks zone!,"Here's a thinking process that leads to the suggested tweets:
+
+1.  **Analyze the Request:** The goal is to write a ""tweet about a new space discovery.""
+2.  **Determine the Tone/Style (Crucial Step):** A tweet needs to be engaging, concise, and exciting. Since no specific discovery was mentioned, I need to create options that fit different tones (scientific, awe-struck, casual).
+3.  **Identify Key Components of a Good Space Tweet:**
+    *   A Hook/Excitement (e.g., ""Mind blown,"" ""Huge news"").
+    *   The Core Information (What was found? e.g., exoplanet, nebula, galaxy).
+    *   Impact/Significance (Why does it matter?).
+    *   Visual Element (Implied: Needs a great photo/video).
+    *   Hashtags (For reach and context).
+
+4.  **Develop Options based on Tone:**
+
+    *   **Option 1: The Scientific/Informative (Credible, detailed):** Focuses on the data and the scientific process. *Target audience: Space enthusiasts, science students.*
+        *(Drafting keywords: Exoplanet, habitable zone, telescope, confirmation.)*
+    *   **Option 2: The Awe-Struck/Poetic (Emotional, grand scale):** Focuses on human wonder and the vastness of space. *Target audience: General public, casual readers.*
+        *(Drafting keywords: Mystery, breathtaking, universe, unimaginable.)*
+    *   **Option 3: The Quick & Exciting (Viral, punchy):** Short, uses emojis, emphasizes the ""wow"" factor. *Target audience: Broad social media users.*
+        *(Drafting keywords: OMG, found, game-changer, look at this.)*
+
+5.  **Refine and Polish (Adding Emojis & Hashtags):** (Self-Correction: Make sure to use relevant emojis like 🚀✨🌌).
+
+    *   *(Reviewing Option 1)* - Looks solid. Needs a specific example (e.g., ""Kepler-200"").
+    *   *(Reviewing Option 2)* - Very evocative. Good for maximum impact.
+    *   *(Reviewing Option 3)* - Perfect for quick engagement.
+
+6",keywords: 1.0
+27,248.0,text_generation,Draft a brief instruction for brewing green tea.,Steep the tea leaves in hot water for exactly three minutes.,"Here's a thinking process that leads to the suggested instructions:
+
+1.  **Analyze the Request:** The goal is to draft *brief* instructions for brewing green tea.
+2.  **Identify Key Variables/Steps (The Science of Green Tea):** Brewing green tea requires specific care because it's delicate and easily over-extracted (bitter).
+    *   Water temperature: Must be lower than black tea (too hot = bitterness). Ideal range is 160°F–185°F (70°C–85°C).
+    *   Steeping time: Needs to be short. Too long = bitter/astringent. (2-3 minutes max, often closer to 1-2 minutes).
+    *   Leaf amount: Standard ratio (e.g., 1 tsp per cup).
+    *   The process: Heat water -> Add leaves -> Steep -> Pour and enjoy.
+3.  **Determine the Tone/Style:** The instructions should be clear, authoritative, and easy to follow (""brief"").
+4.  **Drafting - Option 1 (Very Basic):**
+    *   Boil water. Let it cool a bit. Add tea. Steep for 2 minutes. Drink. (Too vague on temperature).
+5.  **Drafting - Option 2 (Detailed/Technical):**
+    *   Heat filtered water to 80°C. Use the recommended ratio of leaves. Submerge in the hot water and steep for exactly 120 seconds. Strain immediately. (Accurate, but maybe too technical for a general audience).
+6.  **Refining and Selecting the Best Options (The Final Output):** I should provide several versions based on different needs (Quick/Minimalist, Standard/Best Practice, or Detailed/Advanced) so the user can choose the best fit.
+
+    *   *(Self-Correction during drafting: Ensure I emphasize *not* using boiling water.)*
+
+7.  **Final Polish:** Structure the instructions with clear headings and bullet points for maximum readability. (This leads to the three options provided in the final answer).",keywords: 1.0
+28,249.0,text_generation,Write a 1-sentence book blurb for a mystery novel.,A small town hides a dark secret that won't stay buried.,"Here's a thinking process that leads to the suggested blurbs:
+
+1.  **Analyze the Request:** The goal is to write a *one-sentence* book blurb for a *mystery novel*.
+2.  **Identify Key Elements of a Mystery Blurb:** A good mystery blurb needs to establish:
+    *   The stakes (something important is at risk).
+    *   The conflict/crime (a death, a disappearance, a secret).
+    *   The protagonist's involvement (they are the one who must solve it).
+    *   A sense of urgency or dread.
+3.  **Determine Tone/Style:** Since no specific tone was requested, I should provide options that cover different mystery subgenres (e.g., cozy, noir, thriller) to maximize utility.
+
+4.  **Drafting Options (Self-Correction/Refinement):**
+
+    *   *(Attempt 1 - Too vague):* When the body is found, Detective Miller knows it's a puzzle he can't solve. (Weak. Needs more punch.)
+    *   *(Attempt 2 - Noir/Gritty):* The rain never stops in this city, and neither does the blood spilled when Amelia finds her missing husband’s secret ledger. (Better, but maybe too long or descriptive.)
+    *   *(Attempt 3 - High Stakes/Thriller):* Focus on the immediate threat. *Example: When a seemingly perfect life unravels with one brutal crime, she must race against time to find the killer before they strike again.* (Strong, universal appeal.)
+    *   *(Attempt 4 - Cozy/Character-Driven):* Focus on the small community and the unexpected crime. *Example: A quiet village is shattered when a local legend is murdered, forcing an amateur sleuth to confront dark secrets hidden beneath the surface.* (Good for a gentler mystery.)
+
+5.  **Selecting the Best Variety:** I will provide several options so the user can choose the tone that best fits their book. I'll categorize them by mood/genre. (This is the final output structure.)",keywords: 0.9
+29,250.0,text_generation,Write a poetic line about the wind.,The wind whispered secrets through the ancient willow trees.,"Here's a thinking process that leads to various options:
+
+1.  **Analyze the Request:** The user wants ""a poetic line about the wind."" This requires evocative language, rhythm, and imagery, moving beyond simple description (e.g., ""The wind blows hard"").
+
+2.  **Identify Core Themes/Associations of Wind:**
+    *   Movement/Change (passing, ephemeral)
+    *   Sound (whispering, sighing, howling)
+    *   Invisible force (spirit, breath, ghost)
+    *   Power/Wildness (storm, tempest)
+    *   Connection to nature (leaves, scent, mountains)
+
+3.  **Determine Poetic Tone/Style:** A single line needs a strong focus. I should offer variety:
+    *   *Mysterious/Spiritual:* Focus on the unseen force.
+    *   *Gentle/Melancholy:* Focus on sound and passing time.
+    *   *Powerful/Dramatic:* Focus on strength and wildness.
+
+4.  **Drafting Options (Self-Correction/Refinement):**
+
+    *   *(Attempt 1 - Gentle)*: The wind whispers through the trees. (Too plain.) *Revision:* Let's make it sound more like a secret.
+    *   *(Attempt 2 - Powerful)*: It screams across the hills. (A bit cliché.) *Revision:* Use metaphor—it's not just screaming, it's carrying something.
+    *   *(Attempt 3 - Mysterious/Ephemeral)*: Focus on its breath or voice.
+
+5.  **Selecting and Polishing the Best Options (The Final Output):** I will provide a few distinct choices so the user can pick the one that best suits their needs.
+
+    *   *(Choice A - Gentle/Sound)*: Emphasize the whisper.
+    *   *(Choice B - Powerful/Force)*: Emphasize its wild nature.
+    *   *(Choice C - Mysterious/Metaphorical)*: Treat it as a spirit or memory. (This is often the most ""poetic."")
+
+6.  **Final Selection:** (The resulting list provided to the user.)",
+30,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+31,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+32,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+33,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+34,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+35,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+36,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+37,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+38,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+39,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+40,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+41,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+42,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+43,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+44,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+45,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+46,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+47,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+48,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,
+49,,,,,[LOCAL GEMINI ERROR] HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:1234/v1/responses,

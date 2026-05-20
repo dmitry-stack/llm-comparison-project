@@ -1,0 +1,31 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source
+191,coding,en,Write a Python function to merge two dictionaries.,def merge_dicts(d1 d2): return {**d1 **d2},,,code,handmade
+192,coding,en,Write a Python function to check if a year is a leap year.,def is_leap(y): return (y % 4 == 0 and y % 100 != 0) or (y % 400 == 0),,,code,handmade
+193,coding,en,Write a Python function to find the nth Fibonacci number.,def fib(n): a b = 0 1; for _ in range(n): a b = b a+b; return a,,,code,handmade
+194,coding,en,Write a Python function to find the most frequent element in a list.,def most_freq(lst): return max(set(lst) key=lst.count),,,code,handmade
+195,coding,en,Write a Python function to count words in a string.,def count_words(s): return len(s.split()),,,code,handmade
+196,coding,en,Write a Python function to flatten a list of lists.,def flatten(l): return [item for sublist in l for item in sublist],,,code,handmade
+197,coding,en,Write a Python function to calculate the GCD of two numbers.,def gcd(a b): while b: a b = b a % b; return a,,,code,handmade
+198,coding,en,Write a Python function to convert a list of strings to uppercase.,def to_upper(l): return [s.upper() for s in l],,,code,handmade
+199,coding,en,Write a Python function to check if a number is prime.,def is_prime(n): return n > 1 and all(n % i != 0 for i in range(2 int(n**0.5) + 1)),,,code,handmade
+200,coding,en,Write a Python function to read a file and return its lines as a list.,def read_lines(f): with open(f) as file: return file.readlines(),,,code,handmade
+201,coding,en,Write a Python function to reverse the order of words in a sentence.,def rev_sentence(s): return ' '.join(s.split()[::-1]),,,code,handmade
+202,coding,en,Write a Python function to find the intersection of two lists.,def intersect(l1 l2): return list(set(l1) & set(l2)),,,code,handmade
+203,coding,en,Write a Python function to remove None values from a list.,def remove_none(l): return [x for x in l if x is not None],,,code,handmade
+204,coding,en,Write a Python function to sort a list of tuples by the second element.,def sort_tuples(l): return sorted(l key=lambda x: x[1]),,,code,handmade
+205,coding,en,Write a Python function to get the current date and time.,def get_now(): from datetime import datetime; return datetime.now(),,,code,handmade
+206,coding,en,Write a Python function to find the power of a number without using **.,def power(a b): return pow(a b),,,code,handmade
+207,coding,en,Write a Python function to check if two strings are anagrams.,def is_anagram(s1 s2): return sorted(s1) == sorted(s2),,,code,handmade
+208,coding,en,Write a Python function to generate a random integer between 1 and 100.,def rand_100(): import random; return random.randint(1 100),,,code,handmade
+209,coding,en,Write a Python function to sum only the digits in a mixed string.,def sum_digits(s): return sum(int(c) for c in s if c.isdigit()),,,code,handmade
+210,coding,en,Write a Python function to transpose a matrix.,def transpose(m): return [list(row) for row in zip(*m)],,,code,handmade
+211,coding,en,Write a Python function to filter a list for strings longer than 5 chars.,def filter_long(l): return [s for s in l if len(s) > 5],,,code,handmade
+212,coding,en,Write a Python function to check if a list is sorted.,def is_sorted(l): return l == sorted(l),,,code,handmade
+213,coding,en,Write a Python function to return the keys of a dictionary as a list.,def get_keys(d): return list(d.keys()),,,code,handmade
+214,coding,en,Write a Python function to convert decimal to binary string.,def dec_to_bin(n): return bin(n).replace('0b' ''),,,code,handmade
+215,coding,en,Write a Python function to calculate the average of a list.,def average(l): return sum(l) / len(l) if l else 0,,,code,handmade
+216,coding,en,Write a Python function to check if a file exists.,def file_exists(f): import os; return os.path.isfile(f),,,code,handmade
+217,coding,en,Write a Python function to find the index of an element in a list.,def get_index(l x): return l.index(x) if x in l else -1,,,code,handmade
+218,coding,en,Write a Python function to create a dictionary from two lists (keys and values).,def lists_to_dict(k v): return dict(zip(k v)),,,code,handmade
+219,coding,en,Write a Python function to find the length of the longest word in a string.,def longest_word(s): return max(len(w) for w in s.split()) if s else 0,,,code,handmade
+220,coding,en,Write a Python function to strip leading/trailing whitespace from all strings in a list.,def strip_list(l): return [s.strip() for s in l],,,code,handmade

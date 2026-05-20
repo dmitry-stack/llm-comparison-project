@@ -1,0 +1,31 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source
+131,polish,pl,Co oznacza skrót HTTP?,Hypertext Transfer Protocol.,protokół;przesyłania;hipertekstowy,http;sieć,keywords,handmade
+132,polish,pl,Wyjaśnij pojęcie 'pamięć RAM'.,Pamięć o dostępie swobodnym służąca do przechowywania bieżących danych.,RAM;operacyjna;dane,tymczasowa;pamięć,keywords,handmade
+133,polish,pl,Czym jest system operacyjny?,Oprogramowanie zarządzające sprzętem i zasobami komputera.,system;sprzęt;zasoby,oprogramowanie;os,keywords,handmade
+134,polish,pl,Co to jest kompilacja?,Proces tłumaczenia kodu źródłowego na kod maszynowy.,kompilacja;tłumaczenie;kod,maszynowy;źródłowy,keywords,handmade
+135,polish,pl,Wyjaśnij co to jest adres MAC.,Unikalny identyfikator karty sieciowej nadawany przez producenta.,MAC;karta;sieciowa,fizyczny;adres,keywords,handmade
+136,polish,pl,Co to jest 'firewall' (zapora sieciowa)?,System blokujący nieautoryzowany dostęp do sieci.,zapora;blokowanie;sieć,bezpieczeństwo;firewall,keywords,handmade
+137,polish,pl,Czym jest domena internetowa?,Adres tekstowy ułatwiający identyfikację serwera w sieci.,domena;adres;nazwa,serwer;internet,keywords,handmade
+138,polish,pl,Co oznacza termin 'Open Source'?,Oprogramowanie z otwartym kodem źródłowym do modyfikacji.,otwarty;kod;źródłowy,modułowy;darmowy,keywords,handmade
+139,polish,pl,Wyjaśnij czym jest 'cookie' (ciasteczko).,Mały plik tekstowy zapisywany przez przeglądarkę na komputerze.,ciasteczko;plik;przeglądarka,dane;użytkownik,keywords,handmade
+140,polish,pl,Co to jest serwer?,Komputer lub program świadczący usługi dla innych jednostek.,serwer;usługi;klient,komputer;sieć,keywords,handmade
+141,polish,pl,Czym jest szyfrowanie danych?,Proces zamiany danych na postać nieczytelną bez klucza.,szyfrowanie;klucz;bezpieczeństwo,dane;kryptografia,keywords,handmade
+142,polish,pl,Co to jest 'bit'?,Najmniejsza jednostka informacji przyjmująca wartość 0 lub 1.,bit;jednostka;informacja,zero;jeden,keywords,handmade
+143,polish,pl,Wyjaśnij pojęcie 'bajt'.,Jednostka pamięci składająca się zazwyczaj z 8 bitów.,bajt;8;bitów,pamięć;rozmiar,keywords,handmade
+144,polish,pl,Czym jest procesor (CPU)?,Główny układ odpowiedzialny za wykonywanie instrukcji programów.,procesor;CPU;obliczenia,mózg;układ,keywords,handmade
+145,polish,pl,Co to jest algorytm sortowania?,Procedura ustawiania elementów w określonym porządku.,sortowanie;kolejność;algorytm,elementy;lista,keywords,handmade
+146,polish,pl,Wyjaśnij czym jest 'klasa' w C++.,Szablon definiujący stan i zachowanie obiektów.,klasa;szablon;obiekt,atrybuty;metody,keywords,handmade
+147,polish,pl,Czym jest interfejs w programowaniu?,Zestaw metod definiujący sposób komunikacji z modułem.,interfejs;metody;komunikacja,kontrakt;programowanie,keywords,handmade
+148,polish,pl,Co to jest Docker?,Platforma do konteneryzacji aplikacji.,Docker;kontenery;aplikacja,izolacja;wirtualizacja,keywords,handmade
+149,polish,pl,Czym jest Git?,Rozproszony system kontroli wersji.,Git;wersja;system,repozytorium;kod,keywords,handmade
+150,polish,pl,Wyjaśnij pojęcie 'Deadlock' (zakleszczenie).,Sytuacja w której procesy blokują się nawzajem oczekując na zasoby.,zakleszczenie;deadlock;blokada,procesy;zasoby,keywords,handmade
+151,polish,pl,Co to jest model OSI?,Model opisujący strukturę komunikacji sieciowej w 7 warstwach.,OSI;warstwy;sieć,protokoły;standard,keywords,handmade
+152,polish,pl,Czym jest protokół TCP/IP?,Zestaw protokołów komunikacyjnych stosowanych w internecie.,TCP;IP;internet,komunikacja;pakiety,keywords,handmade
+153,polish,pl,Co to jest system plików?,Sposób organizacji i przechowywania danych na nośniku.,system;plików;dane,dysk;organizacja,keywords,handmade
+154,polish,pl,Wyjaśnij czym jest IDE.,Zintegrowane środowisko programistyczne ułatwiające pisanie kodu.,IDE;środowisko;programowanie,edytor;narzędzia,keywords,handmade
+155,polish,pl,Co to jest Linux?,Rodzina systemów operacyjnych opartych na jądrze Linux.,Linux;jądro;system,otwarty;kernel,keywords,handmade
+156,polish,pl,Czym jest router?,Urządzenie sieciowe kierujące pakiety danych między sieciami.,router;pakiety;sieć,urządzenie;kierowanie,keywords,handmade
+157,polish,pl,Co to jest hosting?,Usługa udostępniania miejsca na serwerze dla stron WWW.,hosting;serwer;miejsce,strona;usługa,keywords,handmade
+158,polish,pl,Czym jest SQL Injection?,Atak polegający na wstrzyknięciu złośliwego kodu SQL.,atak;wstrzyknięcie;SQL,bezpieczeństwo;baza,keywords,handmade
+159,polish,pl,Wyjaśnij pojęcie 'Big Data'.,Przetwarzanie bardzo dużych i złożonych zbiorów danych.,Big Data;dane;zbiory,analiza;przetwarzanie,keywords,handmade
+160,polish,pl,Czym jest UX Design?,Projektowanie zorientowane na pozytywne doświadczenia użytkownika.,UX;użytkownik;doświadczenie,projektowanie;interfejs,keywords,handmade

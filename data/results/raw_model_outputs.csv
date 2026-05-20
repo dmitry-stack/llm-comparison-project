@@ -1,0 +1,34 @@
+task_id,category,language,evaluation_type,model,prompt,response,response_time_sec,response_length,reference_answer,required_keywords,optional_keywords,source
+1,reasoning,en,exact,chatgpt,"Task category: reasoning
+Language: en
+
+Task:
+Find the degree of the field extension Q(√2) over Q.","Generated response for: Task category: reasoning
+Language: en
+
+Task:
+Find the degree of the field extension Q(√2) over Q.",0.0,121,2,2,,mmlu_adapted
+1,reasoning,en,exact,gemini,"Task category: reasoning
+Language: en
+
+Task:
+Find the degree of the field extension Q(√2) over Q.","Generated response for: Task category: reasoning
+Language: en
+
+Task:
+Find the degree of the field extension Q(√2) over Q.",0.0,121,2,2,,mmlu_adapted
+1,reasoning,en,exact,pllum,"Task category: reasoning
+Language: en
+
+Task:
+Find the degree of the field extension Q(√2) over Q.","Krok 1: Zauważmy, że Q(√2) jest rozszerzeniem kwadratowym ciała Q, ponieważ √2 jest pierwiastkiem kwadratowym z 2, który nie należy do Q.
+
+Krok 2: Aby znaleźć stopień rozszerzenia, musimy znaleźć rozmiar bazy ciała Q(√2) nad ciałem Q.
+
+Krok 3: Baza ciała Q(√2) nad ciałem Q składa się z wszystkich możliwych kombinacji liniowych elementów Q z użyciem elementów √2 i √4 (który również należy do Q(√2)) jako podstaw.
+
+Krok 4: Mamy więc następujące elementy bazy:
+\[
+1, \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 1
+\-\frac{1}{2}, \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -\frac{1}{2}
+\ \ \ \ \",32.1872,714,2,2,,mmlu_adapted

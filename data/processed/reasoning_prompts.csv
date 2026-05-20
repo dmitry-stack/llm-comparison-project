@@ -1,0 +1,99 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source,,,,,,,,
+101,reasoning,en,What is the sum of the interior angles of a hexagon?,720,720,degrees,exact,handmade,,,,,,,,
+102,reasoning,en,"If all A are B, and all B are C, are all A necessarily C?",Yes,Yes;True,logic;syllogism,exact,handmade,,,,,,,,
+103,reasoning,en,Find the next number in the prime sequence: 2 3 5 7 11 13.,17,17,prime,exact,handmade,,,,,,,,
+104,reasoning,en,A clock shows 3:15. What is the angle between the hour and minute hands?,7.5 degrees,7.5,angle;degrees,exact,handmade,,,,,,,,
+105,reasoning,en,How many edges does a cube have?,12,12,edges,exact,handmade,,,,,,,,
+106,reasoning,en,Solve for x: log10(x) = 3.,1000,1000,logarithm,exact,handmade,,,,,,,,
+107,reasoning,en,What is the probability of rolling a 7 with two standard six-sided dice?,1/6,1/6;0.166,probability,exact,handmade,,,,,,,,
+108,reasoning,en,If a shirt costs $20 after a 50% discount what was the original price?,40,40;original,math,exact,handmade,,,,,,,,
+109,reasoning,en,Which is larger: 2/3 or 3/5?,2/3,2/3;0.66,comparison,exact,handmade,,,,,,,,
+110,reasoning,en,If 5 machines take 5 minutes to make 5 widgets how long does it take 100 machines to make 100 widgets?,5 minutes,5,logic;time,exact,mmlu_adapted,,,,,,,,
+111,reasoning,en,What is the derivative of sin(x)?,cos(x),cos,calculus,exact,handmade,,,,,,,,
+112,reasoning,en,In a group of 30 people how many handshakes occur if everyone shakes hands once?,435,435,combination,exact,handmade,,,,,,,,
+113,reasoning,en,What is the Roman numeral for 1000?,M,M,roman,exact,handmade,,,,,,,,
+114,reasoning,en,How many seconds are in 2 hours?,7200,7200,time,exact,handmade,,,,,,,,
+115,reasoning,en,If Mary's father has five daughters: Nana Nene Nini Nono and ?,Mary,Mary,riddle,exact,handmade,,,,,,,,
+116,reasoning,en,What is the area of a rectangle with length 5 and width 8?,40,40,area,exact,handmade,,,,,,,,
+117,reasoning,en,Identify the outlier: Apple Orange Potato Banana.,Potato,Potato,vegetable,exact,handmade,,,,,,,,
+118,reasoning,en,Solve 2^x = 64.,6,6,exponent,exact,handmade,,,,,,,,
+119,reasoning,en,Is the number 121 a perfect square?,Yes,Yes;True,square,exact,handmade,,,,,,,,
+120,reasoning,en,What is the binary representation of decimal 7?,111,111,binary,exact,handmade,,,,,,,,
+121,reasoning,en,If you rotate a 'p' 180 degrees what letter does it become?,d,d,spatial,exact,handmade,,,,,,,,
+122,reasoning,en,What is the capital of France?,Paris,Paris,geography,exact,handmade,,,,,,,,
+123,reasoning,en,How many states are in the USA?,50,50,politics,exact,handmade,,,,,,,,
+124,reasoning,en,What is the chemical symbol for Gold?,Au,Au,chemistry,exact,handmade,,,,,,,,
+125,reasoning,en,What is the result of 0! (zero factorial)?,1,1,math,exact,handmade,,,,,,,,
+126,reasoning,en,How many sides does a heptagon have?,7,7,geometry,exact,handmade,,,,,,,,
+127,reasoning,en,Convert 100 degrees Celsius to Fahrenheit.,212,212,temperature,exact,handmade,,,,,,,,
+128,reasoning,en,If a car travels at 60 mph how far does it go in 15 minutes?,15 miles,15,distance,exact,handmade,,,,,,,,
+129,reasoning,en,What is the median of 1 3 3 6 7 8 9?,6,6,statistics,exact,handmade,,,,,,,,
+130,reasoning,en,Is an equilateral triangle also equiangular?,Yes,Yes;True,geometry,exact,handmade,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,

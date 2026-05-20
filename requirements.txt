@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+huggingface_hub
+pandas
+pydantic
+sqlite-utils

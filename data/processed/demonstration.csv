@@ -1,0 +1,4 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source
+1,reasoning,en,Find the degree of the field extension Q(√2) over Q.,2,2,,exact,mmlu_adapted
+2,summarization,en,"Summarize the following text: Artificial intelligence is transforming industries by automating repetitive tasks, improving efficiency, and enabling better decision-making.",AI transforms industries by automating tasks and improving efficiency.,AI;industries;automating;efficiency,decision-making;technology,rouge_keywords,handmade
+3,polish,pl,Wyjaśnij czym jest stos w informatyce.,Stos to struktura danych działająca zgodnie z zasadą LIFO.,stos;LIFO;push;pop,last in first out,keywords,handmade

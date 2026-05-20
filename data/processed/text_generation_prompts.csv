@@ -1,0 +1,51 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source
+221,text_generation,en,Write a horror story opening sentence.,The basement door creaked open even though I lived alone.,door;alone,horror;creaked,keywords,handmade
+222,text_generation,en,Draft a LinkedIn post about learning a new skill.,I am excited to share that I have finally mastered Python!,Python;excited;learning,skill;LinkedIn,keywords,handmade
+223,text_generation,en,Write a haiku about autumn.,Yellow leaves fall down / Crisp air chills the morning sun / Winter is coming.,leaves;autumn,fall;chills,keywords,handmade
+224,text_generation,en,Generate a name for a futuristic neon-lit city.,Neo-Veridia,city;neon,future;Veridia,rouge,handmade
+225,text_generation,en,Write a short product review for a waterproof watch.,This watch survived a 10m dive and still looks brand new!,watch;waterproof,review;dive,keywords,handmade
+226,text_generation,en,Draft a text message inviting a friend for coffee.,Hey! Are you free for a coffee at 5 PM today?,coffee;free,meeting;friend,keywords,handmade
+227,text_generation,en,Write a pirate-themed greeting.,Ahoy there matey! Ready to set sail for gold?,ahoy;matey,pirate;sail,keywords,handmade
+228,text_generation,en,Generate a title for a cookbook about spicy food.,Feel the Heat: 101 Spicy Recipes.,spicy;recipes,cookbook;heat,keywords,handmade
+229,text_generation,en,Write a formal apology for missing a deadline.,Please accept my sincere apologies for the delay in submitting the report.,apologize;deadline,delay;report,keywords,handmade
+230,text_generation,en,Write a 1-sentence sales pitch for an umbrella.,Never get wet again with our wind-resistant canopy.,umbrella;wet,sales;pitch,keywords,handmade
+231,text_generation,en,Describe a sunset on Mars in one sentence.,The blue sun dipped below the dusty red horizon.,Mars;sunset;blue,horizon;red,rouge,handmade
+232,text_generation,en,Write a funny pun about bread.,I am bready for a great day!,bread;pun,bready;funny,keywords,handmade
+233,text_generation,en,Draft a short bio for a travel blogger.,Exploring the hidden corners of the world one city at a time.,travel;blogger,bio;exploring,keywords,handmade
+234,text_generation,en,Write a riddle about a shadow.,I follow you all day but disappear at night. What am I?,shadow;disappear,follow;riddle,keywords,handmade
+235,text_generation,en,Generate a name for a new energy drink.,VoltRush,energy;drink,name;rush,rouge,handmade
+236,text_generation,en,Write a congratulatory message for a promotion.,Congratulations on your well-deserved promotion!,congratulations;promotion,success;proud,keywords,handmade
+237,text_generation,en,Describe a futuristic robot in one sentence.,A sleek chrome unit with glowing optic sensors and silent gears.,robot;future,chrome;sensors,rouge,handmade
+238,text_generation,en,Write a call to action for a charity donation.,Help us make a difference—donate today to save lives.,donate;charity,help;difference,keywords,handmade
+239,text_generation,en,Write a warning sign for a high-voltage area.,DANGER: High Voltage. Keep away at all times.,danger;voltage,warning;keep away,keywords,handmade
+240,text_generation,en,Draft a short wedding invitation.,We invite you to celebrate our love on our wedding day.,invite;wedding,celebrate;love,keywords,handmade
+241,text_generation,en,Write a catchy headline for a tech news article.,The Future is Here: AI Surpasses Human Speed.,AI;future,headline;tech,keywords,handmade
+242,text_generation,en,Write a short script line for a superhero.,I don't need a cape to save this city.,superhero;save,city;cape,keywords,handmade
+243,text_generation,en,Generate a motto for a school.,Learning today for a better tomorrow.,motto;learning,school;tomorrow,keywords,handmade
+244,text_generation,en,Write a professional out-of-office message for a holiday.,I am away for the holidays and will return on January 5th.,out of office;holiday,return;January,keywords,handmade
+245,text_generation,en,Write a short description of a rainy day.,The sound of raindrops on the tin roof was steady and soothing.,rainy;day,rain;soothing,rouge,handmade
+246,text_generation,en,Generate a recipe name for a chocolate cake.,Decadent Triple Chocolate Lava Cake.,chocolate;cake,recipe;lava,keywords,handmade
+247,text_generation,en,Write a tweet about a new space discovery.,Astronomers just found a new Earth-like planet in the Goldilocks zone!,planet;space,discovery;tweet,keywords,handmade
+248,text_generation,en,Draft a brief instruction for brewing green tea.,Steep the tea leaves in hot water for exactly three minutes.,tea;brewing,green;steep,keywords,handmade
+249,text_generation,en,Write a 1-sentence book blurb for a mystery novel.,A small town hides a dark secret that won't stay buried.,mystery;novel,secret;town,keywords,handmade
+250,text_generation,en,Write a poetic line about the wind.,The wind whispered secrets through the ancient willow trees.,wind;whispered,poetic;trees,rouge,handmade
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,generated

@@ -1,0 +1,243 @@
+﻿,task_id,category,prompt,reference_answer,model_response,score
+0,131,polish,Co oznacza skrót HTTP?,Hypertext Transfer Protocol.,"HTTP to skrót od Hypertext Transfer Protocol, czyli protokołu komunikacji używanego w sieci Web do przesyłania stron internetowych i innych zasobów.",keywords: 0.3667
+1,132,polish,Wyjaśnij pojęcie 'pamięć RAM'.,Pamięć o dostępie swobodnym służąca do przechowywania bieżących danych.,"Pamięć RAM (Random Access Memory) to rodzaj pamięci komputerowej, która pozwala na odczytywanie i zapisywanie dowolnej komórki pamięci. Jest to bardzo szybki typ pamięci, co czyni go idealnym do użycia jako głównej pamięci dla procesora i innych urządzeń w komputerze.
+
+Pamięć RAM jest zwykle podzielona na adresowalne lokacje, które mogą być odczytywane lub zapisywane pojedynczo. Każda lokacja ma określoną długość, zwykle 8, 16, 32, 64 lub 128 bitów. Procesor może żądać dostępu do dowolnej lokacji pamięci RAM w dowolnym momencie, co odróżnia ją od pamięci o dostępie sekwencyjnym, takiej jak pamięć taśmowa.
+
+Pamięć RAM jest również ulotna, co oznacza, że wymaga zasilania, aby utrzymać swoje dane. Bez zasilania, wszystkie dane są tracone. Dlatego pamięć RAM jest często używana jako pamięć podręczna dla danych, które są przechowywane na dysku twardym lub innym trwałym nośniku.
+
+Istnieje wiele rodzajów pamięci RAM, takich jak DRAM, SRAM, DDR RAM i innych. Każdy z nich ma swoje własne zalety i wady, ale wszystkie są używane w różnych zastosowaniach w komputerach i innych urządzeniach elektronicznych.",keywords: 0.6333
+2,133,polish,Czym jest system operacyjny?,Oprogramowanie zarządzające sprzętem i zasobami komputera.,"System operacyjny (ang. operating system) to podstawowe oprogramowanie komputera, które zarządza jego zasobami i tworzy środowisko do uruchamiania oraz kontroli zadań. System operacyjny odpowiada za zarządzanie pamięcią, procesorem, plikami, urządzeniami wejścia-wyjścia oraz siecią.
+
+Główne funkcje systemu operacyjnego:
+
+1. Zarządzanie pamięcią: Przydziela pamięć operacyjną dla uruchomionych programów i procesów.
+
+2. Zarządzanie procesorem: Przydziela czas procesora dla różnych zadań i procesów.
+
+3. Zarządzanie plikami: Zarządza tworzeniem, modyfikacją i usuwaniem plików oraz folderów.
+
+4. Zarządzanie urządzeniami wejścia-wyjścia: Kontroluje dostęp do urządzeń takich jak klawiatura, mysz, drukarka, skaner itp.
+
+5. Zarządzanie siecią: Umożliwia komunikację między komputerami i urządzeniami sieciowymi.
+
+6. Interfejs użytkownika: Dostarcza graficzny lub tekstowy interfejs użytkownika, który umożliwia interakcję z systemem.
+
+7. Bezpieczeństwo: Zapewnia mechanizmy autoryzacji, autentykacji i kontroli dostępu do zasobów systemowych.
+
+8. Wielozadaniowość: Umożliwia uruchamianie i wykonywanie wielu zadań jednocześnie.
+
+9. Wirtualizacja: Tworzy wirtualne środowiska, które mogą być wykorzystywane do uruchamiania wielu systemów operacyjnych na jednym komputerze.
+
+10. Zarządzanie zasobami: Monitoruje i kontroluje zużycie zasobów systemowych, takich jak pamięć, procesor i dysk twardy.
+
+Systemy operacyjne można podzielić na kilka kategorii:
+
+1. Systemy czasu rzeczywistego: Używane w aplikacjach wymagających precyzyjnego czasu reakcji, takich jak systemy sterowania przemysłowego.
+
+2. Systemy ogólnego przeznaczenia",keywords: 0.4667
+3,134,polish,Co to jest kompilacja?,Proces tłumaczenia kodu źródłowego na kod maszynowy.,"Kompilacja jest to proces tłumaczenia programu z języka programowania na język maszynowy, który może być wykonany przez procesor.",keywords: 0.3667
+4,135,polish,Wyjaśnij co to jest adres MAC.,Unikalny identyfikator karty sieciowej nadawany przez producenta.,"Adres MAC, znany również jako adres sprzętowy lub adres fizyczny, to unikalny numer przypisany do każdego urządzenia sieciowego, takiego jak karta sieciowa, router lub przełącznik. Jest to stały identyfikator, który pozwala na jednoznaczną identyfikację danego urządzenia w sieci.
+
+Adresy MAC są zazwyczaj zapisywane w formacie sześciu par liczb szesnastkowych, rozdzielonych dwukropkami. Na przykład: 00:15:6A:8C:2B:09.
+
+Adresy MAC są używane przez protokoły sieciowe do komunikacji między urządzeniami w sieci lokalnej (LAN). Dzięki temu, że są unikalne, protokoły te mogą prawidłowo kierować pakiety danych do odpowiednich odbiorców.
+
+Warto zauważyć, że adresy MAC nie są zmieniane, w przeciwieństwie do adresów IP, które mogą być dynamiczne lub statyczne, ale są konfigurowalne.
+
+Adresy MAC są zazwyczaj zapisane w pamięci urządzenia podczas produkcji, ale mogą być również zmienione przez administratora sieci w celu zapewnienia lepszej kontroli lub bezpieczeństwa.",keywords: 1.0
+5,136,polish,Co to jest 'firewall' (zapora sieciowa)?,System blokujący nieautoryzowany dostęp do sieci.,"Firewall, znany również jako zapora sieciowa, jest to oprogramowanie lub sprzętowe urządzenie, które monitoruje i kontroluje przychodzący i wychodzący ruch sieciowy w celu zapewnienia bezpieczeństwa sieci komputerowej. Firewall działa jako filtr, który decyduje, które pakiety danych powinny być przepuszczone, a które zablokowane, na podstawie zdefiniowanych reguł bezpieczeństwa. Reguły te mogą być skonfigurowane przez administratora sieci, aby ograniczyć dostęp do sieci z zewnątrz, zapobiegać atakom sieciowym i chronić poufne dane.",keywords: 0.3667
+6,137,polish,Czym jest domena internetowa?,Adres tekstowy ułatwiający identyfikację serwera w sieci.,"Domena internetowa to adres, który umożliwia identyfikację strony internetowej. Domena może być krajowa, funkcjonalna lub globalna.",keywords: 0.6333
+7,138,polish,Co oznacza termin 'Open Source'?,Oprogramowanie z otwartym kodem źródłowym do modyfikacji.,"Open Source to termin używany do opisu oprogramowania, którego kod źródłowy jest udostępniany publicznie, a licencja pozwala na jego swobodne wykorzystanie, modyfikację i rozpowszechnianie. Oprogramowanie Open Source jest często tworzone przez społeczności programistów na całym świecie, co przyczynia się do jego szybkiego rozwoju i poprawiania błędów. Przykładami oprogramowania Open Source są systemy operacyjne Linux, serwer www Apache, edytor tekstu Vim oraz wiele innych narzędzi i aplikacji.",keywords: 0.5333
+8,139,polish,Wyjaśnij czym jest 'cookie' (ciasteczko).,Mały plik tekstowy zapisywany przez przeglądarkę na komputerze.,"Ciasteczko (cookie) to mały kawałek tekstu, który strona internetowa może zapisać na Twoim komputerze, kiedy po raz pierwszy ją odwiedzasz. Kiedy wracasz na tę samą stronę, ciasteczko może zostać odczytane przez stronę, aby np. zapamiętać Twoje ustawienia, preferencje lub informacje logowania. Ciasteczka są powszechnie używane na stronach internetowych, aby ułatwić użytkownikom nawigację i personalizację doświadczeń online. Jednak niektóre ciasteczka mogą być używane do śledzenia aktywności użytkownika w internecie.",keywords: 0.3667
+9,140,polish,Co to jest serwer?,Komputer lub program świadczący usługi dla innych jednostek.,"Serwer to urządzenie lub program, który zarządza przepływem danych między komputerami. Serwer może być fizycznym urządzeniem, takim jak komputer z odpowiednim oprogramowaniem, lub wirtualnym środowiskiem, które udostępnia usługi innym komputerom. Serwery są często używane do przechowywania i udostępniania danych, takich jak pliki, bazy danych, strony internetowe i inne zasoby.",keywords: 0.6333
+10,141,polish,Czym jest szyfrowanie danych?,Proces zamiany danych na postać nieczytelną bez klucza.,"Szyfrowanie danych to proces przekształcania danych w taki sposób, aby były one niezrozumiałe dla osób niepowołanych. Dane są zamieniane na losowy ciąg znaków, który może być odszyfrowany tylko przez osobę posiadającą odpowiedni klucz szyfrujący. Szyfrowanie jest stosowane w celu zapewnienia bezpieczeństwa i poufności danych, np. w transakcjach internetowych, komunikacji e-mailowej czy przechowywaniu poufnych informacji na dysku twardym.",keywords: 0.6333
+11,142,polish,Co to jest 'bit'?,Najmniejsza jednostka informacji przyjmująca wartość 0 lub 1.,bit jest to jednostka informacji.,keywords: 0.5333
+12,143,polish,Wyjaśnij pojęcie 'bajt'.,Jednostka pamięci składająca się zazwyczaj z 8 bitów.,"Bajt to jednostka informacji cyfrowej. Bajt składa się z bitów, a typowy bajt składa się z 8 bitów. Bajt jest często używany jako jednostka pamięci komputera, a także jako jednostka transmisji danych.",keywords: 0.8
+13,144,polish,Czym jest procesor (CPU)?,Główny układ odpowiedzialny za wykonywanie instrukcji programów.,"procesor (CPU, ang. Central Processing Unit) to urządzenie cyfrowe sekwencyjne, realizujące program, czyli wykonujące rozkazy programu. Innymi słowy, procesor to urządzenie, które pobiera dane z pamięci, interpretuje je jako rozkazy i wykonuje te rozkazy. Procesor jest sercem komputera, odpowiedzialnym za wykonywanie obliczeń i sterowanie pracą całego systemu.",keywords: 0.5333
+14,145,polish,Co to jest algorytm sortowania?,Procedura ustawiania elementów w określonym porządku.,"Algorytm sortowania to zbiór reguł i operacji, które mają na celu uporządkowanie elementów w sekwencji danych według określonego kryterium, takiego jak rosnąco lub malejąco. Sortowanie może być przeprowadzone na różnych typach danych, takich jak liczby, ciągi znaków, czy rekordy w bazach danych.
+
+ Istnieje wiele algorytmów sortowania, a każdy z nich ma swoje zalety i wady. Niektóre z najbardziej znanych algorytmów sortowania to:
+
+ 1. Sortowanie przez wstawianie (Insertion Sort):
+   - Jest to prosty algorytm, który działa dobrze dla małych zbiorów danych.
+   - Polega na wstawianiu elementów do odpowiednich miejsc w posortowanej części tablicy.
+
+ 2. Sortowanie przez scalanie (Merge Sort):
+   - Jest to efektywny algorytm dla dużych zbiorów danych.
+   - Dzieli tablicę na mniejsze części, sortuje je osobno, a następnie scala posortowane podtablice.
+
+ 3. Sortowanie szybkie (Quick Sort):
+   - Jest to jeden z najszybszych algorytmów sortowania dla dużych zbiorów danych.
+   - Polega na wyborze elementu zwanego pivotem i podziale tablicy na dwie części: elementy mniejsze i większe od pivotu.
+
+ 4. Sortowanie przez zliczanie (Counting Sort):
+   - Jest to algorytm, który działa dobrze dla danych, które mają skończoną liczbę unikalnych wartości.
+   - Zlicza wystąpienia każdej wartości i umieszcza elementy w posortowanej tablicy.
+
+ 5. Sortowanie przez wybór (Selection Sort):
+   - Jest to prosty algorytm, który działa dobrze dla małych zbiorów danych.
+   - Polega na wyborze najmniejszego elementu z niesortowanej części tablicy i zamianie go miejscami z pierwszym elementem w posortowanej części.
+
+ Wybór odpowiedniego algorytmu sortowania zależy od wielkości zbioru danych, typu danych oraz wymagań dotyczących wydajności i złożoności obliczeniowej.",keywords: 0.6333
+15,146,polish,Wyjaśnij czym jest 'klasa' w C++.,Szablon definiujący stan i zachowanie obiektów.,"w C++ klasa jest definicją nowego typu danych, która może zawierać pola (zmienne) i metody (funkcje). Klasa może być wykorzystana do modelowania obiektów w programie, co ułatwia zarządzanie kodem i jego ponowne wykorzystanie.
+
+Klasa w C++ jest zdefiniowana za pomocą słowa kluczowego ""class"". Oto przykładowa klasa:
+
+```c++
+class PrzykladKlasy {
+ private:
+ int x;
+ int y;
+ public:
+ PrzykladKlasy(int x, int y): x(x), y(y) {}
+ void ustaw_wartości(int x, int y) {
+ this->x = x;
+ this->y = y;
+ }
+ int get_wartości() {
+ return this->x * this->y;
+ }
+};
+```
+
+W tym przykładzie mamy klasę ""PrzykladKlasy"", która zawiera dwa pola (""x"" i ""y"") oraz trzy metody (""ustaw_wartości"", ""get_wartości"" i konstruktor).
+
+Pola są zmiennymi, które są dostępne tylko wewnątrz klasy (są one zdefiniowane jako ""private"").
+
+Metody są funkcjami, które mogą być wywoływane z zewnątrz klasy i wykonują określone operacje na polach klasy.
+
+Konstruktor (""PrzykladKlasy"") jest specjalną metodą, która jest wywoływana przy tworzeniu obiektu klasy. Ustawia on wartości pól ""x"" i ""y"" obiektu.
+
+Dzięki temu, że pola są zdefiniowane jako ""private"", nie możemy bezpośrednio odczytać ani zmienić ich wartości z zewnątrz klasy. Musimy użyć metod, aby wykonać te operacje.
+
+Klasy są bardzo przydatne w programowaniu obiektowym, ponieważ pozwalają na lepsze zorganizowanie kodu i ukrywanie szczegółów implementacji, co ułatwia utrzymanie i rozwijanie programu.",keywords: 0.6333
+16,147,polish,Czym jest interfejs w programowaniu?,Zestaw metod definiujący sposób komunikacji z modułem.,"Interfejs w programowaniu jest podobny do instrukcji obsługi. Tyle że zamiast tłumaczyć, jak obsługiwać odkurzacz, interfejs opisuje, jak korzystać z konkretnej klasy, funkcji lub obiektu.",keywords: 0.2667
+17,148,polish,Co to jest Docker?,Platforma do konteneryzacji aplikacji.,"Docker to platforma do tworzenia, wdrażania i skalowania aplikacji w kontenerach. Pozwala ona na uruchamianie aplikacji w izolowanym środowisku, zwanym kontenerem, który zawiera wszystko, co potrzebne do działania danej aplikacji, w tym kod, zależności i środowisko uruchomieniowe.
+
+Docker umożliwia łatwe zarządzanie kontenerami, ich tworzenie, uruchamianie, zatrzymywanie i usuwanie. Dzięki temu można szybko i efektywnie wdrażać aplikacje na różnych platformach i w różnych środowiskach, takich jak chmura, serwery fizyczne czy środowiska testowe i produkcyjne.
+
+Docker jest oparty na technologii LXC, która pozwala na izolację procesów Linux za pomocą kontenerów. Docker dodaje do tego funkcje zarządzania, obrazami i repozytoriami, co ułatwia tworzenie i dystrybucję aplikacji w kontenerach.
+
+Docker jest szeroko stosowany w branży IT, ponieważ pozwala na zwiększenie elastyczności i skalowalności aplikacji, ułatwia migrację między różnymi środowiskami oraz zapewnia lepszą izolację i bezpieczeństwo aplikacji.",keywords: 0.2667
+18,149,polish,Czym jest Git?,Rozproszony system kontroli wersji.,"Git to rozproszony system kontroli wersji, który jest powszechnie używany w rozwoju oprogramowania. Został stworzony przez Linusa Torvaldsa, twórcę jądra Linux.
+
+Git śledzi zmiany w kodzie źródłowym i umożliwia współpracę wielu programistów nad jednym projektem. Oto główne funkcje i korzyści z używania Git:
+
+1. Rozproszony system kontroli wersji: Git działa na wielu komputerach, co pozwala na efektywną współpracę i synchronizację zmian.
+
+2. Historia zmian: Git rejestruje wszystkie zmiany wprowadzone w kodzie, co pozwala na łatwe cofanie się do poprzednich wersji i analizę historii rozwoju projektu.
+
+3. Gałęzie (branches): Git umożliwia tworzenie wielu gałęzi kodu, co ułatwia pracę nad różnymi wersjami lub funkcjami projektu.
+
+4. Fusion (merging): Git pozwala na łączenie zmian z różnych gałęzi, co ułatwia integrację pracy wielu programistów.
+
+5. Hooks: Git oferuje możliwość definiowania skryptów, które mogą być uruchamiane przed lub po określonych operacjach, co pozwala na automatyzację procesów takich jak kompilacja czy testowanie.
+
+6. Wydajność: Git jest szybki i efektywny, co jest kluczowe w przypadku dużych projektów z wieloma zmianami.
+
+7. Otwartość: Git jest dostępny jako otwarte oprogramowanie, co pozwala na jego używanie w różnych projektach i środowiskach.
+
+8. Wsparcie dla wielu języków programowania: Git obsługuje różne formaty plików, co czyni go uniwersalnym narzędziem dla różnych typów projektów.
+
+Git jest szeroko stosowany w branży IT, szczególnie w projektach open source, gdzie umożliwia efektywną współpracę tysięcy programistów z całego świata.",keywords: 0.9
+19,150,polish,Wyjaśnij pojęcie 'Deadlock' (zakleszczenie).,Sytuacja w której procesy blokują się nawzajem oczekując na zasoby.,"Deadlock, czyli zakleszczenie, to sytuacja, w której dwa lub więcej procesów czeka na zasoby, które są już zajęte przez inne procesy, które z kolei czekają na zasoby zajęte przez pierwsze procesy. W efekcie wszystkie procesy są zablokowane i nie mogą kontynuować swojej pracy.
+
+Przykład:
+Wyobraźmy sobie system operacyjny, w którym istnieją dwa procesy: Procesor 1 i Procesor 2. Procesor 1 potrzebuje dostępu do pamięci, aby kontynuować swoją pracę, ale pamięć jest już zajęta przez Procesor 2. Procesor 2 z kolei potrzebuje dostępu do procesora, aby kontynuować swoją pracę, ale procesor jest już zajęty przez Procesor 1.
+
+W ten sposób, oba procesy są zablokowane i nie mogą kontynuować swojej pracy, ponieważ czekają na zasoby, które są już zajęte przez inne procesy.
+
+Deadlock może wystąpić w systemach operacyjnych, sieciach komputerowych i innych złożonych systemach, w których istnieje wiele procesów i zasobów. Aby zapobiec deadlockom, systemy operacyjne stosują różne mechanizmy, takie jak kolejkowanie procesów, priorytetyzacja zasobów i monitorowanie stanu systemu.",keywords: 0.7333
+20,151,polish,Co to jest model OSI?,Model opisujący strukturę komunikacji sieciowej w 7 warstwach.,"Model OSI (Open Systems Interconnection) to model odniesienia, który został opracowany przez Międzynarodową Organizację Normalizacyjną (ISO) w celu standaryzacji architektury sieci komputerowych. Model ten dzieli sieć na siedem warstw, które są zorganizowane w następujący sposób:
+
+1. Warstwa aplikacji (Application Layer): Ta warstwa odpowiada za interakcję między użytkownikiem a siecią. Przykłady aplikacji to przeglądarki internetowe, programy pocztowe, systemy zarządzania bazami danych itp.
+2. Warstwa prezentacji (Presentation Layer): Ta warstwa zajmuje się formatowaniem danych, które są przesyłane przez sieć. Przykłady funkcji to kompresja, szyfrowanie, kodowanie itp.
+3. Warstwa sesji (Session Layer): Ta warstwa zarządza połączeniami między aplikacjami, zapewniając synchronizację i kontrolę przepływu danych.
+4. Warstwa transportowa (Transport Layer): Ta warstwa odpowiada za przesyłanie danych między węzłami sieci. Przykłady protokołów transportowych to TCP i UDP.
+5. Warstwa sieci (Network Layer): Ta warstwa odpowiada za trasowanie pakietów między węzłami sieci. Przykłady protokołów sieciowych to IP, IPX, OSPF itp.
+6. Warstwa łącza danych (Data Link Layer): Ta warstwa odpowiada za dostarczanie danych między sąsiednimi węzłami sieci. Przykłady protokołów łącza danych to Ethernet, Token Ring, HDLC itp.
+7. Warstwa fizyczna (Physical Layer): Ta warstwa odpowiada za fizyczne przesyłanie danych przez medium transmisyjne. Przykłady technologii fizycznych to kable miedziane, światłowody, fale radiowe itp.
+
+Każda warstwa modelu OSI ma swoje własne funkcje i protokoły, które współpracują ze sobą, aby zapewnić efektywne działanie sieci.",keywords: 0.6333
+21,152,polish,Czym jest protokół TCP/IP?,Zestaw protokołów komunikacyjnych stosowanych w internecie.,Protokół TCP/IP jest de facto standardem komunikacji w Internecie. Został stworzony przez Agencję Zaawansowanych Projektów Badawczych Stanów Zjednoczonych (ARPA) i opisany w dokumencie RFC 791.,keywords: 0.5333
+22,153,polish,Co to jest system plików?,Sposób organizacji i przechowywania danych na nośniku.,"System plików to sposób organizacji danych na dysku twardym, płycie CD, pamięci USB lub innym nośniku danych. Jest to zestaw reguł i struktur, które określają, jak dane są przechowywane, uporządkowywane i udostępniane w systemie komputerowym.
+
+System plików można porównać do systemu katalogowania i przechowywania książek w bibliotece. Każda książka (plik) ma swoją unikalną nazwę (nazwa pliku) i jest przechowywana w określonym miejscu (katalogu lub folderze). System plików zapewnia również mechanizmy do zarządzania uprawnieniami dostępu, śledzenia zmian w plikach oraz optymalizacji dostępu do danych.
+
+Najpopularniejsze systemy plików to:
+
+1. FAT (File Allocation Table) - prosty system plików używany głównie w systemach operacyjnych MS-DOS i Windows 9x.
+2. NTFS (New Technology File System) - zaawansowany system plików używany w systemach operacyjnych Windows NT i nowszych.
+3. ext2/ext3/ext4 - systemy plików używane w systemach operacyjnych Linux.
+4. HFS (Hierarchical File System) - system plików używany w systemach operacyjnych Mac OS.
+5. UFS (Unix File System) - system plików używany w systemach operacyjnych BSD.
+
+Każdy system plików ma swoje unikalne cechy i ograniczenia, które wpływają na wydajność, bezpieczeństwo i funkcjonalność systemu plików.",keywords: 0.9
+23,154,polish,Wyjaśnij czym jest IDE.,Zintegrowane środowisko programistyczne ułatwiające pisanie kodu.,"IDE (Integrated Development Environment) to zintegrowane środowisko programistyczne, które oferuje zestaw narzędzi i funkcji potrzebnych do tworzenia, edytowania, kompilowania i debugowania kodu źródłowego. IDE zazwyczaj obejmuje edytor kodu, kompilator, debugger, system kontroli wersji, a często także inne narzędzia i funkcje, takie jak:
+
+1. Autouzupełnianie kodu
+2. Refaktoryzacja
+3. Walidacja kodu
+4. Integracja z systemami testowania
+5. Graficzne interfejsy użytkownika (GUI)
+6. Wsparcie dla różnych języków programowania
+7. Możliwość pracy zespołowej
+8. Obsługa różnych platform (np. web, mobilne, desktopowe)
+
+Przykłady popularnych IDE to:
+
+1. **Visual Studio** od Microsoftu
+2. **Eclipse** (otwarte źródło)
+3. **NetBeans** (otwarte źródło, własność Oracle)
+4. **IntelliJ IDEA**
+5. **WebStorm**
+6. **Android Studio**
+7. **PyCharm**
+
+Każde z tych IDE ma swoje unikalne cechy i funkcje, ale wszystkie mają na celu ułatwienie procesu tworzenia oprogramowania poprzez zintegrowanie wielu narzędzi i funkcji w jednym środowisku.",keywords: 0.7333
+24,155,polish,Co to jest Linux?,Rodzina systemów operacyjnych opartych na jądrze Linux.,"Linux to rodzaj oprogramowania, które jest używane jako system operacyjny na komputerach i innych urządzeniach. Jest to oprogramowanie otwarte, co oznacza, że jego kod źródłowy jest dostępny publicznie i może być używany przez każdego. Linux jest często używany w połączeniu z innym oprogramowaniem otwartym, takim jak jądro systemu operacyjnego, system plików i interfejs graficzny.",keywords: 0.9
+25,156,polish,Czym jest router?,Urządzenie sieciowe kierujące pakiety danych między sieciami.,"Router to urządzenie sieciowe, które służy do łączenia różnych sieci komputerowych. Jego główną funkcją jest przesyłanie danych pomiędzy różnymi segmentami sieci, decydowanie o tym, któremu urządzeniu w danej chwili przekaże dalej odebrany pakiet oraz маршруtowanie, czyli wybór najlepszej drogi, jaką dany pakiet może dotrzeć do miejsca przeznaczenia.",keywords: 0.3667
+26,157,polish,Co to jest hosting?,Usługa udostępniania miejsca na serwerze dla stron WWW.,"Hosting to usługa polegająca na udostępnianiu użytkownikom miejsca na serwerze, w celu umieszczenia tam swoich danych (np. strony internetowej).",keywords: 0.6333
+27,158,polish,Czym jest SQL Injection?,Atak polegający na wstrzyknięciu złośliwego kodu SQL.,"SQL Injection jest rodzajem ataku na aplikacje webowe, które korzystają z bazy danych. Polega on na wstrzyknięciu specjalnie przygotowanego zapytania SQL do aplikacji, co może prowadzić do ujawnienia danych, modyfikacji lub nawet całkowitego wyłączenia aplikacji.
+
+### Jak działa SQL Injection?
+
+1. **Wstrzyknięcie kodu SQL**: Atakujący wstrzykuje specjalnie przygotowane zapytanie SQL do parametru, który jest przekazywany do bazy danych przez aplikację. Na przykład, jeśli aplikacja oczekuje od użytkownika podania identyfikatora użytkownika (ID), atakujący może wstrzyknąć kod SQL, który może wykonać nieautoryzowane zapytania.
+
+2. **Nieautoryzowany dostęp do danych**: Wstrzyknięty kod SQL może wykonać zapytania, które ujawniają poufne dane, takie jak hasła, dane osobowe, czy inne informacje, do których użytkownik nie powinien mieć dostępu.
+
+3. **Modyfikacja danych**: Atakujący może również modyfikować dane w bazie, np. zmieniać statusy użytkowników, dodawać lub usuwać rekordy, czy nawet zmieniać uprawnienia.
+
+4. **Wyłączenie aplikacji**: W skrajnych przypadkach, wstrzyknięcie kodu SQL może prowadzić do wyłączenia aplikacji, co może spowodować poważne zakłócenia w jej działaniu.
+
+### Przykład ataku
+
+Wyobraźmy sobie, że aplikacja oczekuje od użytkownika podania identyfikatora użytkownika (ID) w formacie:
+
+```
+http://www.example.com/user.php?id=1
+```
+
+Atakujący może wstrzyknąć kod SQL, aby wykonać nieautoryzowane zapytania. Na przykład:
+
+```
+http://www.example.com/user.php?id='OR 1=1'
+```
+
+W tym przypadku, wstrzyknięty kod SQL wykonuje zapytanie:
+
+```
+SELECT * FROM users WHERE id=1 OR 1=1
+```
+
+Co pozwala na wyświetlenie danych użytkownika o",keywords: 0.8
+28,159,polish,Wyjaśnij pojęcie 'Big Data'.,Przetwarzanie bardzo dużych i złożonych zbiorów danych.,"Big Data to termin określający zbiór danych, które są zbyt duże i złożone, by być przetwarzane przez tradycyjne systemy informatyczne. Dane te mogą pochodzić z różnych źródeł, takich jak media społecznościowe, transakcje handlowe, systemy monitoringu, urządzenia IoT i wiele innych. Analiza Big Data pozwala na odkrywanie nowych wzorców, trendów i zależności, które mogą być wykorzystane do poprawy decyzji biznesowych, optymalizacji procesów produkcyjnych, personalizacji usług i wielu innych zastosowań.",keywords: 0.6333
+29,160,polish,Czym jest UX Design?,Projektowanie zorientowane na pozytywne doświadczenia użytkownika.,"UX Design, czyli projektowanie doświadczeń użytkownika, to proces tworzenia produktów cyfrowych (np. aplikacji mobilnych, stron internetowych) w taki sposób, aby były one jak najbardziej przyjazne i intuicyjne dla użytkownika. UX Design obejmuje wiele aspektów, takich jak:
+
+1. Badania użytkowników: projektant UX przeprowadza wywiady, ankiety i testy z użytkownikami, aby zrozumieć ich potrzeby, preferencje i zachowania.
+2. Projektowanie interfejsu użytkownika: projektant UX tworzy interfejs użytkownika, który jest intuicyjny, efektywny i estetyczny.
+3. Optymalizacja konwersji: projektant UX dba o to, aby użytkownicy osiągali cele, które zostały dla nich zaprojektowane (np. zakup produktu, rejestracja konta).
+4. Testowanie i analiza: projektant UX przeprowadza testy i analizy, aby sprawdzić, czy produkt spełnia oczekiwania użytkowników i czy można go ulepszyć.
+
+Celem UX Designu jest stworzenie produktów, które są nie tylko funkcjonalne, ale także przyjemne w użyciu i budzą pozytywne emocje u użytkowników.",keywords: 0.7333

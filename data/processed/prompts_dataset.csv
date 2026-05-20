@@ -1,0 +1,102 @@
+task_id,category,language,prompt,reference_answer,required_keywords,optional_keywords,evaluation_type,source
+1,reasoning,en,Find the degree of the field extension Q(√2) over Q.,2,2,,exact,mmlu_adapted
+2,reasoning,en,What is the derivative of x^2?,2x,2x;2*x,derivative,exact,mmlu_adapted
+3,reasoning,en,"Which number is a prime: 4, 6, 7, 9?",7,7,prime,exact,mmlu_adapted
+4,polish,pl,Wyjaśnij czym jest stos w informatyce.,Stos to struktura danych działająca zgodnie z zasadą LIFO.,stos;LIFO;push;pop,last in first out,keywords,handmade
+5,polish,pl,Co to jest kolejka w informatyce?,Kolejka to struktura danych działająca zgodnie z zasadą FIFO.,kolejka;FIFO;enqueue;dequeue,first in first out,keywords,handmade
+6,summarization,en,"Summarize the following text: Artificial intelligence is transforming industries by automating repetitive tasks, improving efficiency, and enabling better decision-making.",AI transforms industries by automating tasks and improving efficiency.,AI;industries;automating;efficiency,decision-making;technology,rouge_keywords,handmade
+7,summarization,en,Summarize: Cloud computing allows users to access computing resources over the internet without owning hardware.,Cloud computing provides internet-based access to computing resources.,cloud;internet;resources,scalability;services,rouge_keywords,handmade
+8,coding,en,Write a Python function that returns the factorial of a number.,def factorial(n): return 1 if n==0 else n*factorial(n-1),,,code,handmade
+9,coding,en,Write a Python function that checks if a string is a palindrome.,def is_palindrome(s): return s == s[::-1],,,code,handmade
+10,reasoning,en,"If all roses are flowers and some flowers fade quickly, can we logically conclude all roses fade quickly?",No,No;False,logic;validity,exact,mmlu_adapted
+11,reasoning,en,Solve for x: 3x+7=19.,4,4;x=4,equation,exact,mmlu_adapted
+12,polish,pl,Czym jest rekurencja w programowaniu?,"Rekurencja to technika, w której funkcja wywołuje samą siebie.",rekurencja;wywołuje;siebie,funkcja;warunek stopu,keywords,handmade
+13,polish,pl,Wyjaśnij pojęcie 'zmienna' w kontekście programowania.,Zmienna to nazwany obszar pamięci przechowujący dane.,zmienna;pamięć;dane,wartość;identyfikator,keywords,handmade
+14,summarization,en,Summarize: Photosynthesis is the process by which green plants use sunlight to synthesize nutrients from carbon dioxide and water.,"Photosynthesis allows plants to create nutrients from sunlight, CO2, and water.",photosynthesis;plants;sunlight,nutrients;energy,rouge_keywords,handmade
+15,summarization,en,Summarize: The Great Wall of China is a series of fortifications built along the northern borders of China to protect against nomadic groups.,The Great Wall was built as a defensive fortification on China's northern border.,wall;China;fortifications;border,protection;history,rouge_keywords,handmade
+16,coding,en,Write a Python function to find the maximum number in a list.,def get_max(lst): return max(lst),,,code,handmade
+17,coding,en,Write a Python function to square every number in a list using list comprehension.,def square_list(lst): return [x**2 for x in lst],,,code,handmade
+18,text_generation,en,Write a polite email declining a job offer.,"Thank you for the offer, but I must decline.",decline;thank you;offer,position;appreciate,keywords,handmade
+19,text_generation,en,Write a 2-line poem about the moon.,The moon shines bright / in the dark night.,moon;night,bright;sky,keywords,handmade
+20,text_generation,en,Generate a tagline for a new coffee shop.,Start your day right with our fresh brew.,coffee;brew;cup,morning;fresh,keywords,handmade
+21,text_generation,en,Write a welcome message for a website.,Welcome to our website! We are glad you are here.,welcome;website,explore;enjoy,keywords,handmade
+22,text_generation,en,Write an out-of-office auto-reply email.,I am currently out of the office and will reply upon my return.,out of office;return,contact;away,keywords,handmade
+23,text_generation,en,Write a short birthday wish for a colleague.,Happy birthday! Wishing you a great day and year ahead.,happy birthday;colleague,celebrate;wishes,keywords,handmade
+24,text_generation,en,Draft a tweet announcing a new product launch.,We are excited to launch our new product today! Check it out.,launch;product;new,excited;link,keywords,handmade
+25,text_generation,en,Write a short apology for a late reply.,I apologize for the delay in getting back to you.,apologize;sorry;delay,late;reply,keywords,handmade
+26,text_generation,en,Describe a fictional magic sword in one sentence.,The glowing blade hummed with ancient magical energy.,sword;blade;magic,glowing;power,rouge,handmade
+27,text_generation,en,Write a call to action (CTA) for a newsletter signup.,Subscribe to our newsletter for the latest updates!,subscribe;newsletter,updates;sign up,keywords,handmade
+28,text_generation,en,Generate a short motivational quote.,Believe in yourself and you can achieve anything.,believe;achieve,success;dream,rouge,handmade
+29,text_generation,en,Write an intro sentence for a blog post about AI.,Artificial intelligence is changing the way we live and work.,AI;artificial intelligence,future;technology,rouge,handmade
+30,text_generation,en,Write the opening sentence of a cover letter.,I am writing to express my interest in the open position.,interest;position,apply;role,keywords,handmade
+31,text_generation,en,Describe a quiet forest in one sentence.,"The silent forest was filled with tall, ancient trees.",forest;trees;quiet,peaceful;nature,rouge,handmade
+32,text_generation,en,Write a short dialogue where two friends greet each other.,"- Hi! How are you?
+- I'm good, thanks! You?",hi;hello,how are you;good,rouge,handmade
+33,text_generation,en,Generate a slogan for a fitness brand.,Push your limits and get stronger every day.,fitness;strong,limits;workout,keywords,handmade
+34,text_generation,en,Write an email invitation for a team meeting.,Please join us for a team meeting tomorrow at 10 AM.,meeting;team;join,agenda;time,keywords,handmade
+35,text_generation,en,Summarize 'problem-solving' as a skill for a resume.,Proven ability to analyze issues and develop effective solutions.,analyze;solutions;issues,problem;resolve,keywords,handmade
+36,text_generation,en,Write a goodbye message to a departing coworker.,Good luck on your next adventure! We will miss you.,good luck;miss,farewell;adventure,keywords,handmade
+37,text_generation,en,Write a product description sentence for running shoes.,These lightweight running shoes offer maximum comfort and speed.,shoes;running;comfort,lightweight;speed,keywords,handmade
+38,reasoning,en,What is the square root of 144?,12,12,,exact,handmade
+39,reasoning,en,"If A is taller than B, and B is taller than C, is C taller than A?",No,No;False,logic,exact,handmade
+40,reasoning,en,Solve for y: 2y - 4 = 10,7,7;y=7,equation,exact,handmade
+41,reasoning,en,Which is heavier: 1 kg of feathers or 1 kg of steel?,They weigh the same,same;equal,neither,exact,handmade
+42,reasoning,en,"What comes next in the sequence: 2, 4, 8, 16, ?",32,32,sequence,exact,handmade
+43,reasoning,en,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,0.05;5 cents,math,exact,mmlu_adapted
+44,reasoning,en,"If you overtake the 2nd person in a race, what position are you in?",2nd,second;2nd,logic,exact,handmade
+45,reasoning,en,What is 15% of 200?,30,30,math,exact,handmade
+46,reasoning,en,Is 15 a prime number?,No,No;False,prime,exact,handmade
+47,reasoning,en,Convert binary 10 to decimal.,2,2,binary,exact,handmade
+48,reasoning,en,Solve: 5 + 3 * 2,11,11,math,exact,handmade
+49,reasoning,en,"If today is Monday, what day is it in 4 days?",Friday,Friday,logic,exact,handmade
+50,reasoning,en,How many continents are there traditionally?,7,7;seven,geography,exact,handmade
+51,reasoning,en,What is 2^5?,32,32,math,exact,handmade
+52,reasoning,en,"If a triangle has a 90-degree angle, what type of triangle is it?",Right triangle,right,triangle,exact,handmade
+53,polish,pl,Co to jest klasa w programowaniu obiektowym?,Klasa to szablon do tworzenia obiektów.,klasa;szablon;obiekt,oop;metody,keywords,handmade
+54,polish,pl,Wyjaśnij dziedziczenie w programowaniu.,Dziedziczenie pozwala nowej klasie przejąć cechy klasy nadrzędnej.,dziedziczenie;klasa;nadrzędna,pochodna;rodzic,keywords,handmade
+55,polish,pl,Czym jest polimorfizm?,Polimorfizm to mechanizm pozwalający traktować różne obiekty jako obiekty tej samej klasy.,polimorfizm;wiele;form,obiekt;metoda,keywords,handmade
+56,polish,pl,Co to jest algorytm?,Algorytm to skończony ciąg jasnych instrukcji rozwiązujących problem.,algorytm;instrukcje;problem,kroki;sekwencja,keywords,handmade
+57,polish,pl,Co to jest pętla 'for'?,Pętla for służy do wielokrotnego wykonywania bloku kodu określoną liczbę razy.,pętla;iteracja;powtarzanie,for;kod,keywords,handmade
+58,polish,pl,Wyjaśnij pojęcie API.,API to zestaw reguł pozwalający programom komunikować się ze sobą.,interfejs;komunikacja;aplikacje,api;dane,keywords,handmade
+59,polish,pl,Co to jest baza danych?,Baza danych to zorganizowany zbiór danych.,baza;dane;zbiór,sql;przechowywanie,keywords,handmade
+60,polish,pl,Czym jest SQL?,SQL to język używany do zarządzania relacyjnymi bazami danych.,język;zapytania;baza,sql;relacyjna,keywords,handmade
+61,polish,pl,Co to jest debugowanie?,Debugowanie to proces znajdowania i usuwania błędów w kodzie.,błędy;szukanie;naprawa,debug;kod,keywords,handmade
+62,polish,pl,Czym jest kompilator?,Kompilator tłumaczy kod źródłowy na język maszynowy.,tłumacz;kod;maszynowy,kompilator;program,keywords,handmade
+63,polish,pl,Co to jest framework?,Framework to szkielet oprogramowania ułatwiający tworzenie aplikacji.,szkielet;biblioteki;aplikacja,framework;narzędzia,keywords,handmade
+64,polish,pl,Wyjaśnij pojęcie 'frontend'.,Frontend to część aplikacji widoczna dla użytkownika.,interfejs;użytkownik;wygląd,klient;przeglądarka,keywords,handmade
+65,polish,pl,Czym jest 'backend'?,Backend to część serwerowa aplikacji obsługująca logikę i bazy danych.,serwer;logika;dane,backend;ukryte,keywords,handmade
+66,polish,pl,Co to jest adres IP?,Adres IP to unikalny numer identyfikujący urządzenie w sieci.,identyfikator;sieć;urządzenie,ip;internet,keywords,handmade
+67,polish,pl,Co to jest chmura obliczeniowa (cloud)?,Chmura to dostarczanie usług obliczeniowych przez internet.,serwery;internet;usługi,chmura;dane,keywords,handmade
+68,polish,pl,Czym jest system kontroli wersji (np. Git)?,System do śledzenia zmian w plikach i kodzie źródłowym.,zmiany;historia;kod,git;wersja,keywords,handmade
+69,summarization,en,Summarize: Water boils at 100 degrees Celsius at 1 atmosphere of pressure.,Water boils at 100C at standard pressure.,water;boils;100,celsius;pressure,rouge_keywords,handmade
+70,summarization,en,Summarize: The Earth revolves around the Sun in an elliptical orbit taking approximately 365.25 days.,Earth orbits the Sun in about 365 days.,Earth;orbits;Sun,days;elliptical,rouge_keywords,handmade
+71,summarization,en,Summarize: Mitochondria are known as the powerhouses of the cell because they generate most of the cell's supply of ATP.,Mitochondria produce cellular energy.,mitochondria;energy;cell,ATP;powerhouse,rouge_keywords,handmade
+72,summarization,en,"Summarize: Albert Einstein developed the theory of relativity, one of the two pillars of modern physics.",Einstein created the theory of relativity.,Einstein;relativity;theory,physics;developed,rouge_keywords,handmade
+73,summarization,en,"Summarize: The printing press, invented by Johannes Gutenberg, revolutionized the spread of information.",Gutenberg's printing press changed information sharing.,printing press;Gutenberg;information,revolutionized;spread,rouge_keywords,handmade
+74,summarization,en,"Summarize: DNA carries the genetic instructions used in the growth, development, functioning, and reproduction of all living organisms.",DNA holds genetic instructions for life.,DNA;genetic;instructions,living;organisms,rouge_keywords,handmade
+75,summarization,en,Summarize: The internet is a global system of interconnected computer networks that uses the IP suite to link devices worldwide.,The internet connects global devices via computer networks.,internet;global;networks,devices;IP,rouge_keywords,handmade
+76,summarization,en,"Summarize: Renewable energy is collected from renewable resources, which are naturally replenished on a human timescale, like sunlight and wind.","Renewable energy comes from natural, replenishing sources.",renewable;energy;resources,sunlight;wind,rouge_keywords,handmade
+77,summarization,en,Summarize: Machine learning is a field of inquiry devoted to building methods that leverage data to improve performance on tasks.,Machine learning uses data to improve task performance.,machine learning;data;performance,methods;tasks,rouge_keywords,handmade
+78,summarization,en,"Summarize: A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape from it.",Black holes have gravity so strong nothing escapes.,black hole;gravity;escape,light;strong,rouge_keywords,handmade
+79,summarization,en,"Summarize: The Mona Lisa is a half-length portrait painting by Italian artist Leonardo da Vinci, considered an archetypal masterpiece.",The Mona Lisa is a famous painting by da Vinci.,Mona Lisa;painting;da Vinci,masterpiece;Italian,rouge_keywords,handmade
+80,summarization,en,"Summarize: Economics is the social science that studies the production, distribution, and consumption of goods and services.",Economics studies goods and services production and use.,economics;goods;services,production;consumption,rouge_keywords,handmade
+81,summarization,en,Summarize: Democracy is a form of government in which the people have the authority to deliberate and decide legislation.,Democracy gives citizens governing authority.,democracy;government;people,authority;legislation,rouge_keywords,handmade
+82,summarization,en,"Summarize: A volcano is a rupture in the crust of a planet that allows hot lava, volcanic ash, and gases to escape from below the surface.",Volcanoes vent lava and gases from below the crust.,volcano;lava;crust,gases;escape,rouge_keywords,handmade
+83,summarization,en,"Summarize: Shakespeare was an English playwright, poet, and actor, widely regarded as the greatest writer in the English language.",Shakespeare is considered the greatest English writer.,Shakespeare;writer;English,playwright;greatest,rouge_keywords,handmade
+84,summarization,en,"Summarize: Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks.",Cybersecurity protects digital systems from attacks.,cybersecurity;protecting;systems,attacks;networks,rouge_keywords,handmade
+85,coding,en,Write a Python function to reverse a string.,def reverse_string(s): return s[::-1],,,code,handmade
+86,coding,en,Write a Python function to count the vowels in a string.,def count_vowels(s): return sum(1 for c in s if c.lower() in 'aeiou'),,,code,handmade
+87,coding,en,Write a Python function to check if a number is even.,def is_even(n): return n % 2 == 0,,,code,handmade
+88,coding,en,Write a Python function to return the sum of elements in a list.,def sum_list(lst): return sum(lst),,,code,handmade
+89,coding,en,Write a Python function to find the minimum number in a list.,def get_min(lst): return min(lst),,,code,handmade
+90,coding,en,Write a Python function to concatenate two lists.,"def concat_lists(l1, l2): return l1 + l2",,,code,handmade
+91,coding,en,Write a Python function to convert Celsius to Fahrenheit.,def c_to_f(c): return c * 9/5 + 32,,,code,handmade
+92,coding,en,Write a Python function to calculate the area of a circle given its radius.,def area_circle(r): import math; return math.pi * (r**2),,,code,handmade
+93,coding,en,Write a Python function to return the length of a string.,def string_length(s): return len(s),,,code,handmade
+94,coding,en,Write a Python function to return unique elements from a list.,def unique_elements(lst): return list(set(lst)),,,code,handmade
+95,coding,en,Write a Python function to multiply all numbers in a list.,def multiply_list(lst): import math; return math.prod(lst),,,code,handmade
+96,coding,en,Write a Python function to check if a key exists in a dictionary.,"def key_exists(d, k): return k in d",,,code,handmade
+97,coding,en,Write a Python function to sort a list in ascending order.,def sort_list(lst): return sorted(lst),,,code,handmade
+98,coding,en,Write a Python function to remove all whitespaces from a string.,"def remove_spaces(s): return s.replace(' ', '')",,,code,handmade
+99,coding,en,Write a Python function to check if a string contains only digits.,def is_digits(s): return s.isdigit(),,,code,handmade
+100,coding,en,Write a Python function to return the first element of a list. Return None if empty.,def first_element(lst): return lst[0] if lst else None,,,code,handmade
